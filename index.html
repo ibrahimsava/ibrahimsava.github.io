@@ -1,27 +1,27 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ibrahim Savadogo · Ingénieur logiciel Full Stack</title>
-<meta name="description" content="Ibrahim Savadogo, ingénieur logiciel Full Stack basé à Abidjan. Java / Spring Boot, Angular, Flutter, Python / Django, data et IoT. Disponible en CDI et en freelance.">
+<meta name="description" content="Ibrahim Savadogo, ingénieur logiciel Full Stack basé à Abidjan. 2 ans d'expérience en Java / Spring Boot, Angular, Flutter, Python / Django, data et IoT. Disponible en CDI et en freelance.">
 <meta name="author" content="Ibrahim Savadogo">
-<meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E0F12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ibrahimsava.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Ibrahim Savadogo · Ingénieur logiciel Full Stack">
-<meta property="og:description" content="Applications de bout en bout : API Spring Boot et Django, interfaces Angular et Flutter, pipelines de données et IoT.">
+<meta property="og:description" content="2 ans d'expérience. Applications de bout en bout : API Spring Boot et Django, interfaces Angular et Flutter, pipelines de données et IoT.">
 <meta property="og:url" content="https://ibrahimsava.github.io/">
 <meta property="og:image" content="https://ibrahimsava.github.io/photo_Ibrahim.jpg">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23F07A2F'%3EIS%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D10'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%236FA2DE'%3EIS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,6 +31,7 @@
   "url": "https://ibrahimsava.github.io/",
   "image": "https://ibrahimsava.github.io/photo_Ibrahim.jpg",
   "email": "mailto:savadogoibrahim0915@gmail.com",
+  "telephone": "+225 05 76 47 82 31",
   "address": { "@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI" },
   "alumniOf": [
     { "@type": "CollegeOrUniversity", "name": "Université Joseph Ki-Zerbo" },
@@ -41,381 +42,538 @@
 }
 </script>
 <style>
+/* ===========================================================
+   Palette : neutres + UN seul accent. Aucune autre teinte n'est
+   introduite, ce qui evite toute superposition de couleurs.
+   =========================================================== */
 :root {
-  --bg: #FAF8F5;
+  --bg: #FBFAF8;
   --surface: #FFFFFF;
-  --surface-2: #F2EFEA;
-  --ink: #16171A;
-  --ink-2: #4A4D55;
-  --ink-3: #7A7E88;
-  --line: #E4E0D9;
-  --accent: #D9531E;
-  --accent-ink: #B8420F;
-  --accent-soft: #FBE9DF;
-  --ok: #1F8A4C;
-  --shadow: 0 1px 2px rgba(22,23,26,.04), 0 8px 24px rgba(22,23,26,.06);
+  --surface-2: #F4F1EC;
+  --ink: #15171A;
+  --ink-2: #4B4F57;
+  --ink-3: #7E838D;
+  --line: #E6E2DB;
+  --line-2: #D5D0C7;
+  --accent: #27568F;
+  --accent-2: #1B3F6B;
+  --accent-soft: #E9EFF7;
+  --ok: #1F7A4C;
+  --ring: 0 0 0 1px var(--line);
+  --shadow-1: 0 1px 2px rgba(10,12,16,.04), 0 6px 18px rgba(10,12,16,.05);
+  --shadow-2: 0 2px 6px rgba(10,12,16,.06), 0 24px 60px rgba(10,12,16,.12);
   --radius: 14px;
   --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
-  --maxw: 1120px;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --maxw: 1180px;
+  --ease: cubic-bezier(.22,.61,.36,1);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0E0F12; --surface: #16181C; --surface-2: #1C1F24; --ink: #F1EFEA; --ink-2: #B9BBC2; --ink-3: #868A94;
-    --line: #2A2D34; --accent: #FF8A4C; --accent-ink: #FFA06B; --accent-soft: #2B1D16; --ok: #3CCB7F;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35); color-scheme: dark;
+    --bg: #0B0D10; --surface: #13161B; --surface-2: #191D23; --ink: #E8E5DF;
+    --ink-2: #AFB4BD; --ink-3: #7A808B; --line: #242931; --line-2: #333944;
+    --accent: #6FA2DE; --accent-2: #93BCEA; --accent-soft: #131C28; --ok: #3CCB7F;
+    --shadow-1: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.3);
+    --shadow-2: 0 2px 6px rgba(0,0,0,.5), 0 24px 60px rgba(0,0,0,.55);
+    color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0E0F12; --surface: #16181C; --surface-2: #1C1F24; --ink: #F1EFEA; --ink-2: #B9BBC2; --ink-3: #868A94;
-  --line: #2A2D34; --accent: #FF8A4C; --accent-ink: #FFA06B; --accent-soft: #2B1D16; --ok: #3CCB7F;
-  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35); color-scheme: dark;
+  --bg: #0B0D10; --surface: #13161B; --surface-2: #191D23; --ink: #E8E5DF;
+  --ink-2: #AFB4BD; --ink-3: #7A808B; --line: #242931; --line-2: #333944;
+  --accent: #6FA2DE; --accent-2: #93BCEA; --accent-soft: #131C28; --ok: #3CCB7F;
+  --shadow-1: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.3);
+  --shadow-2: 0 2px 6px rgba(0,0,0,.5), 0 24px 60px rgba(0,0,0,.55);
+  color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-img { max-width: 100%; display: block; }
+img, svg { max-width: 100%; display: block; }
 a { color: inherit; }
-h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.015em; }
+h1, h2, h3, h4 { margin: 0; font-weight: 600; letter-spacing: -.015em; }
 p { margin: 0; }
-ul { margin: 0; padding: 0; list-style: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; z-index: 200; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; z-index: 500; }
 .skip:focus { left: 12px; }
-.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
-@media (max-width: 600px) { .wrap { padding: 0 16px; } }
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
+@media (max-width: 640px) { .wrap { padding: 0 18px; } }
 .mono { font-family: var(--mono); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Header */
-header.top { position: sticky; top: 0; z-index: 100; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+/* ---------- Spot lumineux qui suit le curseur (tres discret) ---------- */
+.spot { position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%);
+  opacity: 0; transition: opacity .5s var(--ease); }
+body.has-pointer .spot { opacity: 1; }
+
+/* ---------- Header ---------- */
+header.top { position: sticky; top: 0; z-index: 200; background: color-mix(in srgb, var(--bg) 78%, transparent);
+  backdrop-filter: saturate(1.5) blur(16px); -webkit-backdrop-filter: saturate(1.5) blur(16px);
+  border-bottom: 1px solid transparent; transition: border-color .25s, background .25s; }
 header.top.scrolled { border-bottom-color: var(--line); }
-.nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 15px; }
-.brand-mark { width: 30px; height: 30px; border-radius: 8px; background: var(--ink); color: var(--bg); display: grid; place-items: center; font: 600 13px var(--serif); }
-.nav-links { display: flex; gap: 28px; }
-.nav-links a { text-decoration: none; color: var(--ink-2); font-size: 14px; font-weight: 500; transition: color .15s; }
+.progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; transform: scaleX(0); transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 600; font-size: 15px; }
+.brand-mark { width: 32px; height: 32px; border-radius: 9px; background: var(--ink); color: var(--bg); display: grid; place-items: center;
+  font: 700 13px var(--serif); transition: transform .4s var(--ease), background .25s; }
+.brand:hover .brand-mark { transform: rotate(-8deg) scale(1.06); background: var(--accent); color: #fff; }
+.nav-links { position: relative; display: flex; gap: 26px; }
+.nav-links a { text-decoration: none; color: var(--ink-2); font-size: 14px; font-weight: 500; padding: 6px 2px; transition: color .2s; }
 .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+.nav-ind { position: absolute; bottom: -2px; height: 2px; border-radius: 2px; background: var(--accent); width: 0; left: 0;
+  transition: transform .42s var(--ease), width .42s var(--ease), opacity .3s; opacity: 0; }
+.nav-links a.active ~ .nav-ind, .nav-ind.on { opacity: 1; }
 .nav-tools { display: flex; align-items: center; gap: 8px; }
-.tool-btn { height: 34px; min-width: 34px; padding: 0 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 9px; cursor: pointer; font: 500 12px var(--mono); display: inline-flex; align-items: center; justify-content: center; gap: 6px; transition: border-color .15s; }
-.tool-btn:hover { border-color: var(--ink-3); }
+.tool-btn { height: 36px; min-width: 36px; padding: 0 11px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 10px; cursor: pointer; font: 500 12px var(--mono); display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  transition: border-color .2s, transform .2s var(--ease), color .2s; }
+.tool-btn:hover { border-color: var(--line-2); transform: translateY(-1px); }
 .tool-btn svg { width: 16px; height: 16px; }
 .menu-btn { display: none; }
-@media (max-width: 820px) {
-  .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 16px 16px; }
-  .nav-links.open { display: flex; }
-  .nav-links a { padding: 12px 0; font-size: 16px; border-bottom: 1px solid var(--line); }
+@media (max-width: 880px) {
+  .nav-links { display: none; position: absolute; top: 66px; left: 0; right: 0; flex-direction: column; gap: 0;
+    background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 18px 18px; }
+  .nav-links.open { display: flex; animation: slideDown .28s var(--ease); }
+  .nav-links a { padding: 13px 0; font-size: 16px; border-bottom: 1px solid var(--line); }
+  .nav-ind { display: none; }
   .menu-btn { display: inline-flex; }
 }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
-/* Buttons */
-.btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 11px; text-decoration: none; font-weight: 500; font-size: 15px; border: 1px solid transparent; transition: transform .15s, background .15s, border-color .15s; white-space: nowrap; }
-.btn:hover { transform: translateY(-1px); }
+/* ---------- Boutons ---------- */
+.btn { position: relative; display: inline-flex; align-items: center; gap: 9px; height: 48px; padding: 0 22px; border-radius: 12px;
+  text-decoration: none; font-weight: 500; font-size: 15px; border: 1px solid transparent; cursor: pointer; overflow: hidden;
+  transition: transform .25s var(--ease), background .25s, border-color .25s, box-shadow .25s; }
+.btn > * { position: relative; z-index: 1; }
 .btn-primary { background: var(--ink); color: var(--bg); }
-.btn-primary:hover { background: color-mix(in srgb, var(--ink) 88%, var(--accent)); }
+.btn-primary::before { content: ''; position: absolute; inset: 0; background: var(--accent); transform: translateY(101%); transition: transform .36s var(--ease); }
+.btn-primary:hover::before { transform: none; }
+.btn-primary:hover { color: #fff; box-shadow: var(--shadow-1); }
 .btn-outline { border-color: var(--line); background: var(--surface); color: var(--ink); }
-.btn-outline:hover { border-color: var(--ink-3); }
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
 .btn svg { width: 17px; height: 17px; }
+.btn.mag:hover { transform: translate(var(--tx, 0), var(--ty, 0)); }
 
-/* Hero */
-.hero { padding: 72px 0 56px; }
-.hero-grid { display: grid; grid-template-columns: 1.35fr .85fr; gap: 56px; align-items: center; }
-.status { display: inline-flex; align-items: center; gap: 10px; padding: 6px 12px 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 13px; color: var(--ink-2); }
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 60%, transparent); animation: ping 2.4s infinite; }
-@keyframes ping { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 8px transparent; } }
-.hero h1 { font-family: var(--serif); font-size: clamp(42px, 6.4vw, 76px); line-height: 1.02; margin: 22px 0 14px; letter-spacing: -.025em; }
-.hero h1 .role { display: block; color: var(--ink-3); font-size: .5em; letter-spacing: -.01em; margin-top: 10px; line-height: 1.15; }
-.hero h1 .role em { font-style: italic; color: var(--accent); }
-.lede { font-size: clamp(17px, 1.9vw, 19px); color: var(--ink-2); max-width: 58ch; margin-bottom: 30px; }
+/* ---------- Hero ---------- */
+.hero { position: relative; padding: 84px 0 64px; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: 1.4fr .8fr; gap: 60px; align-items: center; }
+.status { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 11px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); font-size: 13px; color: var(--ink-2); flex-wrap: wrap; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); animation: ping 2.4s infinite; }
+@keyframes ping { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
+.status .sep { width: 1px; height: 14px; background: var(--line); }
+.status .clock { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+.hello { font-size: 15px; color: var(--ink-2); margin-top: 20px; }
+.hello .wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.4s ease-in-out 1s 2; }
+@keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(14deg); } 20% { transform: rotate(-8deg); } 40% { transform: rotate(-4deg); } 50% { transform: rotate(10deg); } }
+.hero h1 { font-family: var(--serif); font-size: clamp(44px, 6.6vw, 80px); line-height: 1; margin: 10px 0 0; letter-spacing: -.03em; }
+.hero h1 .ln { display: block; overflow: hidden; }
+.hero h1 .ln > span { display: block; }
+.role-line { display: block; margin-top: 16px; font-family: var(--sans); font-size: clamp(17px, 2.1vw, 23px); font-weight: 500;
+  letter-spacing: -.01em; color: var(--ink-3); line-height: 1.3; }
+.roto { color: var(--accent); font-weight: 600; white-space: nowrap; display: inline-block;
+  transition: opacity .32s var(--ease), transform .32s var(--ease); }
+.roto.swap { opacity: 0; transform: translateY(-6px); }
+.lede { font-size: clamp(17px, 1.9vw, 19px); color: var(--ink-2); max-width: 56ch; margin: 24px 0 32px; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
-.portrait { position: relative; justify-self: end; width: 100%; max-width: 360px; }
-.portrait-frame { aspect-ratio: 4/5; border-radius: 22px; overflow: hidden; background: var(--surface-2); border: 1px solid var(--line); box-shadow: var(--shadow); }
-.portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
-.facts { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 56px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
-.fact { padding: 20px 22px; border-right: 1px solid var(--line); }
+
+.portrait { position: relative; justify-self: end; width: 100%; max-width: 350px; }
+.portrait-frame { position: relative; aspect-ratio: 4/5; border-radius: 24px; overflow: hidden; background: var(--surface-2);
+  border: 1px solid var(--line); box-shadow: var(--shadow-2); }
+.portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; transition: transform .9s var(--ease); }
+.portrait:hover .portrait-frame img { transform: scale(1.04); }
+.portrait::after { content: ''; position: absolute; inset: -14px; border-radius: 32px; border: 1px solid var(--line);
+  pointer-events: none; opacity: .7; }
+.portrait-badge { position: absolute; left: -16px; bottom: 26px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px 14px; box-shadow: var(--shadow-1); font: 500 12px var(--mono); color: var(--ink-2); z-index: 2; }
+.portrait-badge b { color: var(--accent); }
+
+/* Signal : rappel discret du travail capteurs / data */
+.signal { margin-top: 56px; height: 56px; width: 100%; opacity: .75; }
+
+/* ---------- Statistiques ---------- */
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 28px; border: 1px solid var(--line);
+  border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+.fact { padding: 22px 24px; border-right: 1px solid var(--line); position: relative; }
 .fact:last-child { border-right: 0; }
-.fact b { display: block; font: 600 26px/1.1 var(--serif); letter-spacing: -.02em; }
+.fact b { display: block; font: 600 30px/1.05 var(--serif); letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
 .fact span { font-size: 13.5px; color: var(--ink-3); }
-@media (max-width: 900px) {
-  .hero { padding-top: 40px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-  .portrait { justify-self: start; max-width: 300px; }
+.fact::after { content: ''; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--accent); transition: width .6s var(--ease); }
+.fact.lit::after { width: 100%; }
+@media (max-width: 920px) {
+  .hero { padding-top: 46px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+  .portrait { justify-self: start; max-width: 290px; }
   .facts { grid-template-columns: repeat(2, 1fr); }
   .fact:nth-child(2) { border-right: 0; }
   .fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
 }
 
-/* Sections */
-section { padding: 88px 0; }
-.sec-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 40px; flex-wrap: wrap; }
-.kicker { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--accent-ink); margin-bottom: 12px; display: block; }
-.sec-head h2 { font-family: var(--serif); font-size: clamp(30px, 4vw, 44px); line-height: 1.1; max-width: 22ch; }
-.sec-head p { color: var(--ink-2); max-width: 46ch; }
+/* ---------- Sections ---------- */
+section { position: relative; padding: 96px 0; z-index: 1; }
+.sec-head { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 44px; flex-wrap: wrap; }
+.kicker { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .15em; color: var(--accent); margin-bottom: 13px;
+  display: inline-flex; align-items: center; gap: 9px; }
+.kicker::before { content: ''; width: 22px; height: 1px; background: var(--accent); }
+.sec-head h2 { font-family: var(--serif); font-size: clamp(31px, 4.1vw, 46px); line-height: 1.08; max-width: 22ch; letter-spacing: -.025em; }
+.sec-head p { color: var(--ink-2); max-width: 44ch; }
 .alt { background: var(--surface-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
-/* Pillars */
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.pillar { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 14px; }
-.pillar-icon { width: 42px; height: 42px; border-radius: 11px; background: var(--accent-soft); color: var(--accent-ink); display: grid; place-items: center; }
+/* ---------- Piliers ---------- */
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.pillar { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px;
+  display: flex; flex-direction: column; gap: 15px; overflow: hidden; transition: border-color .3s, transform .35s var(--ease); }
+.pillar:hover { border-color: var(--line-2); transform: translateY(-3px); }
+.pillar::before { content: ''; position: absolute; top: 0; left: 0; height: 2px; width: 0; background: var(--accent); transition: width .5s var(--ease); }
+.pillar:hover::before { width: 100%; }
+.pillar-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
 .pillar-icon svg { width: 22px; height: 22px; }
-.pillar h3 { font-size: 19px; }
+.pillar h3 { font-size: 19.5px; }
 .pillar p { color: var(--ink-2); font-size: 15px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
-.chip { font: 500 12px var(--mono); padding: 4px 9px; border-radius: 7px; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
-@media (max-width: 900px) { .pillars { grid-template-columns: 1fr; } }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; font: 500 12px var(--mono); padding: 5px 10px; border-radius: 8px;
+  background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); transition: border-color .2s, color .2s; }
+.chip:hover { border-color: var(--line-2); color: var(--ink); }
+@media (max-width: 920px) { .pillars { grid-template-columns: 1fr; } }
 
-/* Featured case studies */
-.case { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; margin-bottom: 20px; box-shadow: var(--shadow); }
-.case-body { padding: 40px; display: flex; flex-direction: column; gap: 18px; }
-.case-meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font: 500 12px var(--mono); color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; }
-.case-meta .tag { color: var(--accent-ink); background: var(--accent-soft); padding: 3px 8px; border-radius: 6px; }
-.case h3 { font-family: var(--serif); font-size: clamp(24px, 2.6vw, 30px); line-height: 1.15; }
-.case-summary { color: var(--ink-2); }
-.case dl { margin: 0; display: grid; gap: 12px; }
-.case dt { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
-.case dd { margin: 2px 0 0; font-size: 15px; color: var(--ink-2); }
-.case-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 6px; }
-.link-arrow { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; font-size: 15px; text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: border-color .15s, gap .15s; }
-.link-arrow:hover { border-color: var(--accent); gap: 10px; }
-.case-visual { background: var(--surface-2); border-left: 1px solid var(--line); padding: 40px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
-.flow-title { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
-.flow { display: flex; flex-direction: column; gap: 0; }
-.node { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; gap: 14px; align-items: center; }
-.node-n { flex: none; width: 28px; height: 28px; border-radius: 8px; background: var(--ink); color: var(--bg); display: grid; place-items: center; font: 600 12px var(--mono); }
-.node b { display: block; font-size: 15px; font-weight: 600; }
-.node small { color: var(--ink-3); font-size: 13px; }
-.edge { width: 2px; height: 18px; background: var(--line); margin-left: 29px; position: relative; }
-.edge::after { content: ''; position: absolute; bottom: -1px; left: -4px; border: 5px solid transparent; border-top-color: var(--ink-3); border-bottom: 0; }
-@media (max-width: 900px) {
-  .case { grid-template-columns: 1fr; }
-  .case-visual { border-left: 0; border-top: 1px solid var(--line); padding: 28px 24px; }
-  .case-body { padding: 28px 24px; }
+/* ---------- Icones techno : monochromes, couleur de marque au survol ---------- */
+.ti { width: 15px; height: 15px; flex: none; display: inline-block;
+  background: currentColor; -webkit-mask: var(--u) center / contain no-repeat; mask: var(--u) center / contain no-repeat;
+  transition: background .25s; }
+.chip:hover .ti, .stack-col li:hover .ti, .card:hover .ti { background: var(--c, currentColor); }
+.stack-col .ti { width: 17px; height: 17px; }
+
+/* ---------- Etudes de cas ---------- */
+.case { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; margin-bottom: 26px;
+  box-shadow: var(--shadow-1); transition: border-color .3s, box-shadow .4s var(--ease); }
+.case:hover { border-color: var(--line-2); box-shadow: var(--shadow-2); }
+.case-head { display: flex; justify-content: space-between; align-items: start; gap: 24px; padding: 34px 36px 0; flex-wrap: wrap; }
+.case-meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font: 500 11.5px var(--mono); color: var(--ink-3);
+  text-transform: uppercase; letter-spacing: .09em; margin-bottom: 12px; }
+.case-meta .tag { color: var(--accent); background: var(--accent-soft); padding: 4px 9px; border-radius: 6px; }
+.case h3 { font-family: var(--serif); font-size: clamp(25px, 2.7vw, 32px); line-height: 1.12; letter-spacing: -.025em; max-width: 20ch; }
+.case-summary { color: var(--ink-2); max-width: 46ch; font-size: 16px; }
+.case-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 36px; padding: 28px 36px 36px; align-items: start; }
+.case dl { margin: 0; display: grid; gap: 16px; }
+.case dt { font: 500 11.5px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
+.case dd { margin: 4px 0 0; font-size: 15.2px; color: var(--ink-2); }
+.case dd code { font: 500 13.5px var(--mono); background: var(--surface-2); border: 1px solid var(--line);
+  border-radius: 6px; padding: 1px 6px; color: var(--ink); }
+.case-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 22px; }
+.link-arrow { display: inline-flex; align-items: center; gap: 7px; font-weight: 500; font-size: 15px; text-decoration: none; color: var(--ink);
+  border-bottom: 1px solid var(--line-2); padding-bottom: 3px; transition: border-color .2s, gap .25s var(--ease), color .2s; }
+.link-arrow:hover { border-color: var(--accent); color: var(--accent); gap: 12px; }
+@media (max-width: 960px) {
+  .case-grid { grid-template-columns: 1fr; gap: 28px; padding: 24px 22px 28px; }
+  .case-head { padding: 26px 22px 0; }
 }
 
-/* Project grid */
-.more-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 56px 0 20px; flex-wrap: wrap; }
-.more-head h3 { font-family: var(--serif); font-size: 26px; }
-.filters { display: flex; gap: 6px; flex-wrap: wrap; }
-.filter { height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); font: 500 13px var(--sans); cursor: pointer; transition: all .15s; }
-.filter:hover { color: var(--ink); border-color: var(--ink-3); }
-.filter[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s, box-shadow .15s; }
-.card:hover { border-color: var(--ink-3); transform: translateY(-2px); box-shadow: var(--shadow); }
-.card[hidden] { display: none; }
-.card-top { display: flex; justify-content: space-between; align-items: center; font: 500 12px var(--mono); color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; }
-.card-top svg { width: 18px; height: 18px; color: var(--ink-3); transition: color .15s, transform .15s; }
-.card:hover .card-top svg { color: var(--accent); transform: translate(2px, -2px); }
-.card h4 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
-.card p { color: var(--ink-2); font-size: 14.5px; }
-.card .chips { padding-top: 8px; }
-.badge-wip { font: 500 11px var(--mono); color: var(--accent-ink); background: var(--accent-soft); padding: 2px 7px; border-radius: 6px; text-transform: none; letter-spacing: 0; }
-@media (max-width: 960px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+/* ---------- Cadre d'apercu (capture d'ecran) ---------- */
+.shot { margin: 0; position: relative; border-radius: 16px; overflow: hidden; background: #0B0D10; border: 1px solid var(--line);
+  box-shadow: var(--shadow-1); cursor: zoom-in; transition: transform .45s var(--ease), box-shadow .45s var(--ease), border-color .3s; }
+.shot img { width: 100%; height: auto; transition: transform .7s var(--ease); }
+.shot:hover { transform: translateY(-4px); box-shadow: var(--shadow-2); border-color: var(--line-2); }
+.shot:hover img { transform: scale(1.02); }
+.shot .zoom { position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 7px;
+  background: rgba(11,13,16,.82); color: #E8E5DF; border: 1px solid rgba(255,255,255,.14); border-radius: 9px; padding: 7px 11px;
+  font: 500 11.5px var(--mono); opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s var(--ease);
+  backdrop-filter: blur(6px); pointer-events: none; }
+.shot:hover .zoom, .shot:focus-visible .zoom { opacity: 1; transform: none; }
+.shot .zoom svg { width: 13px; height: 13px; }
+.shot-cap { margin-top: 12px; font: 400 13px var(--sans); color: var(--ink-3); }
+.shot-cap b { color: var(--ink-2); font-weight: 500; }
+.shot-phone { max-width: 310px; margin-inline: auto; background: transparent; border: 0; box-shadow: none; }
+.shot-phone:hover { box-shadow: none; }
 
-/* Now */
-.now { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.now-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
-.now-item .kicker { margin-bottom: 8px; }
-.now-item h3 { font-size: 19px; margin-bottom: 8px; }
-.now-item p { color: var(--ink-2); font-size: 15px; }
-@media (max-width: 800px) { .now { grid-template-columns: 1fr; } }
-
-/* Stack */
-.stack { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
-.stack-col { padding: 26px; border-right: 1px solid var(--line); }
-.stack-col:last-child { border-right: 0; }
-.stack-col h3 { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--accent-ink); margin-bottom: 16px; }
-.stack-col li { padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 15px; display: flex; justify-content: space-between; gap: 8px; }
-.stack-col li:last-child { border-bottom: 0; }
-.stack-col li span { color: var(--ink-3); font-size: 13px; text-align: right; }
-@media (max-width: 960px) { .stack { grid-template-columns: repeat(2, 1fr); } .stack-col:nth-child(2) { border-right: 0; } .stack-col:nth-child(-n+2) { border-bottom: 1px solid var(--line); } }
-@media (max-width: 560px) { .stack { grid-template-columns: 1fr; } .stack-col { border-right: 0 !important; border-bottom: 1px solid var(--line); } .stack-col:last-child { border-bottom: 0; } }
-
-/* Timeline */
-.tl { position: relative; display: grid; gap: 0; }
-.tl-item { display: grid; grid-template-columns: 180px 1fr; gap: 32px; padding: 26px 0; border-top: 1px solid var(--line); }
-.tl-item:last-child { border-bottom: 1px solid var(--line); }
-.tl-when { font: 500 13px var(--mono); color: var(--ink-3); padding-top: 3px; }
-.tl-type { display: inline-block; margin-top: 8px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent-ink); }
-.tl-item h3 { font-size: 19px; }
-.tl-org { color: var(--ink-3); font-size: 15px; margin: 2px 0 10px; }
-.tl-item ul { display: grid; gap: 6px; }
-.tl-item li { color: var(--ink-2); font-size: 15px; padding-left: 18px; position: relative; }
-.tl-item li::before { content: ''; position: absolute; left: 2px; top: .7em; width: 6px; height: 1.5px; background: var(--accent); }
-@media (max-width: 700px) { .tl-item { grid-template-columns: 1fr; gap: 8px; } }
-
-/* Contact */
-.contact { text-align: left; }
-.contact-box { background: var(--ink); color: var(--bg); border-radius: 24px; padding: clamp(32px, 6vw, 64px); display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; }
-.contact-box .kicker { color: var(--accent); }
-.contact-box h2 { font-family: var(--serif); font-size: clamp(32px, 4.6vw, 52px); line-height: 1.05; margin-bottom: 16px; }
-.contact-box p { color: color-mix(in srgb, var(--bg) 72%, transparent); max-width: 48ch; }
-.contact-links { display: grid; gap: 10px; }
-.contact-links a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--bg) 20%, transparent); border-radius: 12px; text-decoration: none; transition: background .15s, border-color .15s; font-weight: 500; }
-.contact-links a:hover { background: color-mix(in srgb, var(--bg) 8%, transparent); border-color: color-mix(in srgb, var(--bg) 40%, transparent); }
-.contact-links small { display: block; font: 400 12px var(--mono); color: color-mix(in srgb, var(--bg) 60%, transparent); margin-bottom: 2px; }
-.contact-links span.v { word-break: break-all; }
-.contact-links svg { width: 18px; height: 18px; flex: none; }
-@media (max-width: 860px) { .contact-box { grid-template-columns: 1fr; } }
-
-footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
-.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-.foot a { color: var(--ink-2); text-decoration: none; }
-.foot a:hover { color: var(--ink); }
-
-.reveal.pending { opacity: 0; transform: translateY(14px); }
-
-/* Greeting + clock */
-.hello { font-size: 15px; color: var(--ink-2); margin-top: 18px; }
-.hello .wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.4s ease-in-out 1s 2; }
-@keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(14deg); } 20% { transform: rotate(-8deg); } 40% { transform: rotate(-4deg); } 50% { transform: rotate(10deg); } }
-.status { flex-wrap: wrap; }
-.status .sep { width: 1px; height: 14px; background: var(--line); }
-.status .clock { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
-.hero h1 { margin-top: 8px; }
-
-/* Palette trigger */
-.kbd-btn { gap: 8px; padding: 0 10px 0 9px; color: var(--ink-2); }
-.kbd-btn kbd { font: 500 11px var(--mono); padding: 1px 5px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface-2); color: var(--ink-3); }
-@media (max-width: 820px) { .kbd-btn kbd { display: none; } }
-
-/* Tech icons */
-.chip { display: inline-flex; align-items: center; gap: 6px; }
-.ti { width: 14px; height: 14px; flex: none; display: inline-block; object-fit: contain; }
-.ti-m { background: var(--c); -webkit-mask: var(--u) center / contain no-repeat; mask: var(--u) center / contain no-repeat; }
-.stack-col li { align-items: center; }
-.stack-col li > span.tn { display: inline-flex; align-items: center; gap: 9px; color: inherit; font-size: inherit; text-align: left; flex: 1 1 auto; min-width: 0; }
-.stack-col li > span:not(.tn) { flex: 0 1 auto; max-width: 48%; }
-.stack-col .tis { display: inline-flex; gap: 4px; flex: none; }
-.stack-col .ti { width: 18px; height: 18px; }
-.card-top .tis { display: inline-flex; gap: 5px; align-items: center; }
-.card-top .ti { width: 16px; height: 16px; }
-.card-top .lbl { display: inline-flex; align-items: center; gap: 8px; }
-:root[data-theme="dark"] .ti.dk { filter: invert(1) hue-rotate(180deg) brightness(1.3); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ti.dk { filter: invert(1) hue-rotate(180deg) brightness(1.3); } }
-.brand span:last-child { white-space: nowrap; }
-@media (max-width: 440px) { .brand span:last-child { display: none; } }
-@media (max-width: 520px) { .status { border-radius: 14px; row-gap: 4px; } .status .sep { display: none; } .status .clock { flex-basis: 100%; padding-left: 18px; } }
-
-/* Command palette */
-.cmdk { position: fixed; inset: 0; z-index: 300; display: none; align-items: flex-start; justify-content: center; padding: 12vh 16px 16px; background: rgba(0,0,0,.38); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
-.cmdk.open { display: flex; animation: fadeIn .14s ease; }
-@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-.cmdk-panel { width: 100%; max-width: 580px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.28); overflow: hidden; animation: pop .16s ease; }
-@keyframes pop { from { transform: translateY(-6px) scale(.985); opacity: 0; } to { transform: none; opacity: 1; } }
-.cmdk-search { display: flex; align-items: center; gap: 10px; padding: 0 16px; border-bottom: 1px solid var(--line); }
-.cmdk-search svg { width: 18px; height: 18px; color: var(--ink-3); flex: none; }
-.cmdk-search input { flex: 1; min-width: 0; height: 54px; border: 0; outline: 0; background: transparent; color: var(--ink); font: 400 16px var(--sans); }
-.cmdk-search kbd { font: 500 11px var(--mono); padding: 2px 6px; border: 1px solid var(--line); border-radius: 5px; color: var(--ink-3); }
-.cmdk-list { max-height: min(56vh, 420px); overflow-y: auto; padding: 8px; }
-.cmdk-group { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-3); padding: 10px 10px 6px; }
-.cmdk-item { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px; border: 0; border-radius: 9px; background: transparent; color: var(--ink); font: 400 15px var(--sans); text-align: left; cursor: pointer; }
-.cmdk-item .ic { width: 28px; height: 28px; border-radius: 7px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; flex: none; color: var(--ink-2); }
-.cmdk-item .ic svg { width: 15px; height: 15px; }
-.cmdk-item small { margin-left: auto; color: var(--ink-3); font: 400 12px var(--mono); }
-.cmdk-item[aria-selected="true"] { background: var(--accent-soft); }
-.cmdk-item[aria-selected="true"] .ic { color: var(--accent-ink); border-color: transparent; background: var(--surface); }
-.cmdk-empty { padding: 28px 12px; text-align: center; color: var(--ink-3); }
-.cmdk-foot { display: flex; gap: 16px; padding: 10px 16px; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-3); background: var(--surface-2); }
-.cmdk-foot kbd { font: 500 11px var(--mono); padding: 1px 5px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); margin-right: 4px; }
-
-/* Toast */
-.toast-wrap { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 400; display: grid; gap: 8px; pointer-events: none; width: max-content; max-width: calc(100vw - 32px); }
-.toast { display: flex; align-items: center; gap: 10px; background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 12px; font-size: 14px; box-shadow: 0 12px 30px rgba(0,0,0,.25); animation: toastIn .22s ease; }
-.toast svg { width: 18px; height: 18px; color: var(--ok); flex: none; }
-.toast.out { animation: toastOut .2s ease forwards; }
-@keyframes toastIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-@keyframes toastOut { to { opacity: 0; transform: translateY(6px); } }
-
-/* Case study: live flow */
-.node { transition: border-color .25s, box-shadow .25s, transform .25s; cursor: default; }
-.node.lit { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); transform: translateX(4px); }
+/* ---------- Flux anime ---------- */
+.flow-title { font: 500 11.5px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); display: block; margin-bottom: 14px; }
+.flow { display: flex; flex-direction: column; }
+.node { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; gap: 14px;
+  align-items: center; transition: border-color .3s, box-shadow .3s, transform .3s var(--ease); }
+.node-n { flex: none; width: 28px; height: 28px; border-radius: 8px; background: var(--ink); color: var(--bg); display: grid; place-items: center;
+  font: 600 12px var(--mono); transition: background .3s, color .3s; }
+.node b { display: block; font-size: 14.5px; font-weight: 600; }
+.node small { color: var(--ink-3); font-size: 13px; }
+.edge { width: 2px; height: 20px; background: var(--line); margin-left: 29px; position: relative; }
+.edge::after { content: ''; position: absolute; bottom: -1px; left: -4px; border: 5px solid transparent; border-top-color: var(--line-2); border-bottom: 0; }
+.node.lit { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); transform: translateX(5px); }
 .node.lit .node-n { background: var(--accent); color: #fff; }
-.edge.flowing::before { content: ''; position: absolute; left: -2px; top: 0; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); animation: drop .45s ease-in forwards; }
-@keyframes drop { from { top: -3px; opacity: 1; } to { top: 15px; opacity: .2; } }
-.flow-hint { font-size: 12.5px; color: var(--ink-3); }
-.flow-hint button { font: inherit; color: var(--accent-ink); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.edge.flowing::before { content: ''; position: absolute; left: -2px; top: 0; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent); animation: drop .45s ease-in forwards; }
+@keyframes drop { from { top: -3px; opacity: 1; } to { top: 17px; opacity: .2; } }
+.flow-hint { font-size: 12.5px; color: var(--ink-3); margin-top: 14px; }
+.flow-hint button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px; }
 
-/* Backoffice dashboard */
-.dash { margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
-.dash-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--bg); flex-wrap: wrap; }
-.dash-title { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
-.live { display: inline-flex; align-items: center; gap: 6px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); padding: 3px 8px; border-radius: 999px; }
+/* ---------- Galerie de projets ---------- */
+.more-head { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin: 62px 0 24px; flex-wrap: wrap; }
+.more-head h3 { font-family: var(--serif); font-size: 27px; letter-spacing: -.02em; }
+.filters { display: flex; gap: 7px; flex-wrap: wrap; }
+.filter { height: 36px; padding: 0 15px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+  font: 500 13px var(--sans); cursor: pointer; transition: all .22s var(--ease); }
+.filter:hover { color: var(--ink); border-color: var(--line-2); }
+.filter[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  transition: border-color .3s, transform .4s var(--ease), box-shadow .4s var(--ease); transform-style: preserve-3d; }
+.card:hover { border-color: var(--line-2); box-shadow: var(--shadow-2); }
+.card[hidden] { display: none; }
+.card-shot { position: relative; background: #0B0D10; border-bottom: 1px solid var(--line); aspect-ratio: 16/10; overflow: hidden; }
+.card-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .8s var(--ease); }
+.card:hover .card-shot img { transform: scale(1.05); }
+.card-shot::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in srgb, #0B0D10 70%, transparent), transparent 55%); }
+.card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 11px; flex: 1; }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font: 500 11.5px var(--mono); color: var(--ink-3);
+  text-transform: uppercase; letter-spacing: .08em; }
+.card-top .lbl { display: inline-flex; align-items: center; gap: 8px; }
+.card-top .tis { display: inline-flex; gap: 6px; align-items: center; }
+.card-top > svg { width: 17px; height: 17px; flex: none; transition: color .2s, transform .3s var(--ease); }
+.card:hover .card-top > svg { color: var(--accent); transform: translate(3px, -3px); }
+.card h4 { font-size: 18px; letter-spacing: -.012em; }
+.card p { color: var(--ink-2); font-size: 14.5px; }
+.card .chips { padding-top: 6px; }
+@media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 660px) { .grid { grid-template-columns: 1fr; } }
+
+/* ---------- En ce moment ---------- */
+.now { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.now-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; transition: border-color .3s, transform .35s var(--ease); }
+.now-item:hover { border-color: var(--line-2); transform: translateY(-3px); }
+.now-item .kicker { margin-bottom: 10px; }
+.now-item h3 { font-size: 19.5px; margin-bottom: 9px; }
+.now-item p { color: var(--ink-2); font-size: 15px; }
+@media (max-width: 820px) { .now { grid-template-columns: 1fr; } }
+
+/* ---------- Tableau de bord GitHub ---------- */
+.dash { margin-top: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.dash-bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 15px 22px; border-bottom: 1px solid var(--line);
+  background: var(--bg); flex-wrap: wrap; }
+.dash-title { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 15px; }
+.live { display: inline-flex; align-items: center; gap: 6px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .1em;
+  color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); padding: 3px 9px; border-radius: 999px; }
 .live .dot { width: 6px; height: 6px; }
-.dash-meta { font: 400 12px var(--mono); color: var(--ink-3); display: flex; align-items: center; gap: 10px; }
-.icon-btn { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); display: grid; place-items: center; cursor: pointer; }
-.icon-btn:hover { color: var(--ink); border-color: var(--ink-3); }
+.dash-meta { font: 400 12px var(--mono); color: var(--ink-3); display: flex; align-items: center; gap: 11px; }
+.icon-btn { width: 32px; height: 32px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+  display: grid; place-items: center; cursor: pointer; transition: color .2s, border-color .2s; }
+.icon-btn:hover { color: var(--ink); border-color: var(--line-2); }
 .icon-btn svg { width: 15px; height: 15px; }
 .icon-btn.spin svg { animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .dash-body { display: grid; grid-template-columns: 1.4fr 1fr; }
-.dash-feed { padding: 8px 20px 16px; border-right: 1px solid var(--line); min-width: 0; }
-.dash-side { padding: 18px 20px 20px; display: grid; gap: 18px; align-content: start; }
-.dash h4 { margin: 10px 0 6px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-3); }
-.feed-item { display: grid; grid-template-columns: 32px 1fr auto; gap: 12px; align-items: center; padding: 11px 0; border-bottom: 1px dashed var(--line); text-decoration: none; color: inherit; }
+.dash-feed { padding: 10px 22px 18px; border-right: 1px solid var(--line); min-width: 0; }
+.dash-side { padding: 20px 22px 22px; display: grid; gap: 20px; align-content: start; }
+.dash h4 { margin: 10px 0 8px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-3); }
+.feed-item { display: grid; grid-template-columns: 32px 1fr auto; gap: 13px; align-items: center; padding: 12px 0;
+  border-bottom: 1px dashed var(--line); text-decoration: none; color: inherit; }
 .feed-item:last-child { border-bottom: 0; }
-.feed-item:hover b { color: var(--accent-ink); }
+.feed-item:hover b { color: var(--accent); }
 .avatar { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: var(--surface-2); display: block; }
-.feed-item b { font-weight: 600; transition: color .15s; }
+.feed-item b { font-weight: 600; transition: color .2s; }
 .feed-item p { font-size: 14px; color: var(--ink-2); line-height: 1.45; min-width: 0; overflow-wrap: anywhere; }
 .feed-item .lang { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--ink-3); margin-left: 6px; }
 .feed-item .lang i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 .feed-item time { font: 400 12px var(--mono); color: var(--ink-3); white-space: nowrap; }
-.kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.kpi { border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
-.kpi b { display: block; font: 600 22px/1.1 var(--serif); }
+.kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+.kpi { border: 1px solid var(--line); border-radius: 11px; padding: 13px; }
+.kpi b { display: block; font: 600 22px/1.1 var(--serif); font-variant-numeric: tabular-nums; }
 .kpi span { font-size: 12px; color: var(--ink-3); }
-.langbar { display: flex; height: 8px; border-radius: 99px; overflow: hidden; background: var(--surface-2); margin: 4px 0 12px; gap: 2px; }
-.langbar i { display: block; height: 100%; transition: width .8s ease; }
-.langs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; font-size: 13px; color: var(--ink-2); }
-.langs li { display: flex; align-items: center; gap: 7px; }
+.langbar { display: flex; height: 8px; border-radius: 99px; overflow: hidden; background: var(--surface-2); margin: 5px 0 13px; gap: 2px; }
+.langbar i { display: block; height: 100%; transition: width .9s var(--ease); }
+.langs { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 14px; font-size: 13px; color: var(--ink-2); }
+.langs li { display: flex; align-items: center; gap: 8px; }
 .langs li i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .langs li span { margin-left: auto; font: 400 12px var(--mono); color: var(--ink-3); }
-.sk { display: block; height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--surface-2), var(--line), var(--surface-2)); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
+.sk { display: block; height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--surface-2), var(--line), var(--surface-2));
+  background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 .dash-empty { padding: 20px 0; color: var(--ink-3); font-size: 14px; }
-.dash-empty a { color: var(--accent-ink); }
-@media (max-width: 820px) { .dash-body { grid-template-columns: 1fr; } .dash-feed { border-right: 0; border-bottom: 1px solid var(--line); } }
+.dash-empty a { color: var(--accent); }
+@media (max-width: 860px) { .dash-body { grid-template-columns: 1fr; } .dash-feed { border-right: 0; border-bottom: 1px solid var(--line); } }
 
-/* Contact form */
-.msg-form { margin-top: 12px; padding-top: 32px; border-top: 1px solid color-mix(in srgb, var(--bg) 16%, transparent); display: grid; gap: 14px; grid-column: 1 / -1; }
-.msg-form h3 { font-size: 17px; }
+/* ---------- Bandeau techno ---------- */
+.ribbon { margin-bottom: 40px; border-block: 1px solid var(--line); padding: 16px 0; overflow: hidden;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+.ribbon-track { display: flex; gap: 42px; width: max-content; animation: marquee 44s linear infinite; }
+.ribbon:hover .ribbon-track { animation-play-state: paused; }
+.ribbon-item { display: inline-flex; align-items: center; gap: 10px; font: 500 14px var(--mono); color: var(--ink-3); white-space: nowrap;
+  transition: color .25s; }
+.ribbon-item:hover { color: var(--ink); }
+.ribbon-item .ti { width: 18px; height: 18px; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* ---------- Stack ---------- */
+.stack { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--surface); overflow: hidden; }
+.stack-col { padding: 28px; border-right: 1px solid var(--line); }
+.stack-col:last-child { border-right: 0; }
+.stack-col h3 { font: 500 11.5px var(--mono); text-transform: uppercase; letter-spacing: .13em; color: var(--accent); margin-bottom: 18px; }
+.stack-col li { padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 15px; display: flex; justify-content: space-between;
+  gap: 8px; align-items: center; }
+.stack-col li:last-child { border-bottom: 0; }
+.stack-col li > span.tn { display: inline-flex; align-items: center; gap: 10px; color: inherit; flex: 1 1 auto; min-width: 0; }
+.stack-col li > span:not(.tn) { flex: 0 1 auto; max-width: 48%; color: var(--ink-3); font-size: 13px; text-align: right; }
+.stack-col .tis { display: inline-flex; gap: 5px; flex: none; }
+@media (max-width: 1000px) { .stack { grid-template-columns: repeat(2, 1fr); } .stack-col:nth-child(2) { border-right: 0; } .stack-col:nth-child(-n+2) { border-bottom: 1px solid var(--line); } }
+@media (max-width: 580px) { .stack { grid-template-columns: 1fr; } .stack-col { border-right: 0 !important; border-bottom: 1px solid var(--line); } .stack-col:last-child { border-bottom: 0; } }
+
+/* ---------- Parcours ---------- */
+.tl { position: relative; }
+.tl-item { display: grid; grid-template-columns: 186px 1fr; gap: 34px; padding: 28px 0; border-top: 1px solid var(--line); position: relative; }
+.tl-item:last-child { border-bottom: 1px solid var(--line); }
+.tl-item::before { content: ''; position: absolute; top: -1px; left: 0; height: 1px; width: 0; background: var(--accent); transition: width .7s var(--ease); }
+.tl-item:hover::before { width: 100%; }
+.tl-when { font: 500 13px var(--mono); color: var(--ink-3); padding-top: 3px; }
+.tl-type { display: inline-block; margin-top: 9px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }
+.tl-item h3 { font-size: 19.5px; }
+.tl-org { color: var(--ink-3); font-size: 15px; margin: 3px 0 11px; }
+.tl-item ul { display: grid; gap: 7px; }
+.tl-item li { color: var(--ink-2); font-size: 15px; padding-left: 19px; position: relative; }
+.tl-item li::before { content: ''; position: absolute; left: 2px; top: .72em; width: 7px; height: 1.5px; background: var(--accent); }
+@media (max-width: 720px) { .tl-item { grid-template-columns: 1fr; gap: 10px; } }
+
+/* ---------- Contact ---------- */
+.contact-box { background: var(--ink); color: var(--bg); border-radius: 26px; padding: clamp(32px, 6vw, 68px);
+  display: grid; grid-template-columns: 1.25fr 1fr; gap: 44px; align-items: end; position: relative; overflow: hidden; }
+.contact-box::before { content: ''; position: absolute; top: -40%; right: -10%; width: 60%; height: 180%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent), transparent 62%); pointer-events: none; }
+.contact-box > * { position: relative; }
+.contact-box .kicker { color: var(--accent-2); }
+.contact-box .kicker::before { background: var(--accent-2); }
+.contact-box h2 { font-family: var(--serif); font-size: clamp(32px, 4.6vw, 54px); line-height: 1.04; margin-bottom: 18px; letter-spacing: -.03em; }
+.contact-box p { color: color-mix(in srgb, var(--bg) 72%, transparent); max-width: 46ch; }
+.contact-links { display: grid; gap: 10px; }
+.contact-links a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 18px;
+  border: 1px solid color-mix(in srgb, var(--bg) 20%, transparent); border-radius: 12px; text-decoration: none; font-weight: 500;
+  transition: background .25s, border-color .25s, transform .25s var(--ease); }
+.contact-links a:hover { background: color-mix(in srgb, var(--bg) 9%, transparent); border-color: color-mix(in srgb, var(--bg) 42%, transparent); transform: translateX(4px); }
+.contact-links small { display: block; font: 400 12px var(--mono); color: color-mix(in srgb, var(--bg) 60%, transparent); margin-bottom: 3px; }
+.contact-links span.v { word-break: break-all; }
+.contact-links svg { width: 18px; height: 18px; flex: none; }
+.msg-form { margin-top: 12px; padding-top: 34px; border-top: 1px solid color-mix(in srgb, var(--bg) 16%, transparent);
+  display: grid; gap: 15px; grid-column: 1 / -1; }
+.msg-form h3 { font-size: 17.5px; }
 .msg-form .opts { display: flex; flex-wrap: wrap; gap: 8px; }
-.opt { height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--bg) 25%, transparent); background: transparent; color: var(--bg); font: 500 13px var(--sans); cursor: pointer; transition: background .15s, color .15s; }
+.opt { height: 36px; padding: 0 15px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--bg) 25%, transparent);
+  background: transparent; color: var(--bg); font: 500 13px var(--sans); cursor: pointer; transition: background .2s, color .2s; }
 .opt[aria-pressed="true"] { background: var(--bg); color: var(--ink); }
-.msg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.field { display: grid; gap: 6px; }
+.msg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.field { display: grid; gap: 7px; }
 .field label { font: 400 12px var(--mono); color: color-mix(in srgb, var(--bg) 65%, transparent); }
-.field input, .field textarea { width: 100%; border: 1px solid color-mix(in srgb, var(--bg) 22%, transparent); background: color-mix(in srgb, var(--bg) 6%, transparent); color: var(--bg); border-radius: 10px; padding: 12px 14px; font: 400 15px var(--sans); resize: vertical; }
+.field input, .field textarea { width: 100%; border: 1px solid color-mix(in srgb, var(--bg) 22%, transparent);
+  background: color-mix(in srgb, var(--bg) 6%, transparent); color: var(--bg); border-radius: 11px; padding: 13px 15px;
+  font: 400 15px var(--sans); resize: vertical; }
 .field input::placeholder, .field textarea::placeholder { color: color-mix(in srgb, var(--bg) 42%, transparent); }
-.field input:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-.field.err input, .field.err textarea { border-color: #F26B5B; }
-.msg-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.msg-actions .btn { background: var(--accent); color: #fff; border: 0; cursor: pointer; font-family: var(--sans); }
+.field input:focus, .field textarea:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; border-color: transparent; }
+.field.err input, .field.err textarea { border-color: #D98282; }
+.msg-actions { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; }
+.msg-actions .btn { background: var(--accent); color: #fff; border: 0; }
+.msg-actions .btn::before { background: var(--accent-2); }
 .msg-actions small { color: color-mix(in srgb, var(--bg) 55%, transparent); font-size: 13px; }
+@media (max-width: 880px) { .contact-box { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .msg-grid { grid-template-columns: 1fr; } }
-.reveal { transition: opacity .6s ease, transform .6s ease; }
+
+footer { padding: 36px 0 52px; color: var(--ink-3); font-size: 14px; position: relative; z-index: 1; }
+.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.foot a { color: var(--ink-2); text-decoration: none; }
+.foot a:hover { color: var(--accent); }
+
+/* ---------- Visionneuse plein ecran ---------- */
+.lb { position: fixed; inset: 0; z-index: 400; display: none; align-items: center; justify-content: center; padding: 56px 24px 84px;
+  background: rgba(6,7,9,.9); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.lb.open { display: flex; animation: fadeIn .2s var(--ease); }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.lb-img { max-width: min(1280px, 100%); max-height: 100%; border-radius: 14px; border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 30px 90px rgba(0,0,0,.6); animation: lbIn .28s var(--ease); object-fit: contain; }
+@keyframes lbIn { from { opacity: 0; transform: scale(.965) translateY(10px); } to { opacity: 1; transform: none; } }
+.lb-cap { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); max-width: min(760px, calc(100% - 48px));
+  text-align: center; color: #D9D6D0; font-size: 14px; line-height: 1.5; }
+.lb-cap b { color: #fff; font-weight: 600; display: block; margin-bottom: 3px; }
+.lb-count { position: absolute; left: 50%; top: 18px; transform: translateX(-50%); font: 500 12px var(--mono); color: #9AA0AA; }
+.lb-btn { position: absolute; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.16);
+  background: rgba(255,255,255,.07); color: #fff; display: grid; place-items: center; cursor: pointer; transition: background .2s, transform .2s var(--ease); }
+.lb-btn:hover { background: rgba(255,255,255,.16); transform: scale(1.06); }
+.lb-btn svg { width: 19px; height: 19px; }
+.lb-prev { left: 18px; top: 50%; margin-top: -22px; }
+.lb-next { right: 18px; top: 50%; margin-top: -22px; }
+.lb-close { right: 18px; top: 18px; }
+@media (max-width: 620px) { .lb { padding: 56px 12px 92px; } .lb-prev { left: 8px; } .lb-next { right: 8px; } }
+
+/* ---------- Palette de commandes ---------- */
+.cmdk { position: fixed; inset: 0; z-index: 450; display: none; align-items: flex-start; justify-content: center; padding: 12vh 16px 16px;
+  background: rgba(6,7,9,.42); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.cmdk.open { display: flex; animation: fadeIn .14s ease; }
+.cmdk-panel { width: 100%; max-width: 600px; background: var(--surface); border: 1px solid var(--line); border-radius: 17px;
+  box-shadow: 0 28px 70px rgba(0,0,0,.3); overflow: hidden; animation: pop .18s var(--ease); }
+@keyframes pop { from { transform: translateY(-8px) scale(.98); opacity: 0; } to { transform: none; opacity: 1; } }
+.cmdk-search { display: flex; align-items: center; gap: 11px; padding: 0 17px; border-bottom: 1px solid var(--line); }
+.cmdk-search svg { width: 18px; height: 18px; color: var(--ink-3); flex: none; }
+.cmdk-search input { flex: 1; min-width: 0; height: 56px; border: 0; outline: 0; background: transparent; color: var(--ink); font: 400 16px var(--sans); }
+.cmdk-search kbd { font: 500 11px var(--mono); padding: 2px 6px; border: 1px solid var(--line); border-radius: 5px; color: var(--ink-3); }
+.cmdk-list { max-height: min(56vh, 430px); overflow-y: auto; padding: 8px; }
+.cmdk-group { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-3); padding: 11px 10px 6px; }
+.cmdk-item { display: flex; align-items: center; gap: 13px; width: 100%; padding: 11px 10px; border: 0; border-radius: 10px;
+  background: transparent; color: var(--ink); font: 400 15px var(--sans); text-align: left; cursor: pointer; }
+.cmdk-item .ic { width: 29px; height: 29px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line);
+  display: grid; place-items: center; flex: none; color: var(--ink-2); }
+.cmdk-item .ic svg { width: 15px; height: 15px; }
+.cmdk-item small { margin-left: auto; color: var(--ink-3); font: 400 12px var(--mono); }
+.cmdk-item[aria-selected="true"] { background: var(--accent-soft); }
+.cmdk-item[aria-selected="true"] .ic { color: var(--accent); border-color: transparent; background: var(--surface); }
+.cmdk-empty { padding: 30px 12px; text-align: center; color: var(--ink-3); }
+.cmdk-foot { display: flex; gap: 18px; padding: 11px 17px; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-3); background: var(--surface-2); }
+.cmdk-foot kbd { font: 500 11px var(--mono); padding: 1px 5px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); margin-right: 4px; }
+.kbd-btn { gap: 8px; padding: 0 11px 0 10px; color: var(--ink-2); }
+.kbd-btn kbd { font: 500 11px var(--mono); padding: 1px 5px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface-2); color: var(--ink-3); }
+@media (max-width: 880px) { .kbd-btn kbd { display: none; } }
+
+/* ---------- Notifications ---------- */
+.toast-wrap { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 500; display: grid; gap: 8px;
+  pointer-events: none; width: max-content; max-width: calc(100vw - 32px); }
+.toast { display: flex; align-items: center; gap: 11px; background: var(--ink); color: var(--bg); padding: 13px 17px; border-radius: 12px;
+  font-size: 14px; box-shadow: 0 14px 34px rgba(0,0,0,.28); animation: toastIn .24s var(--ease); }
+.toast svg { width: 18px; height: 18px; color: var(--ok); flex: none; }
+.toast.out { animation: toastOut .2s ease forwards; }
+@keyframes toastIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes toastOut { to { opacity: 0; transform: translateY(6px); } }
+
+/* ---------- Apparitions au defilement ---------- */
+.reveal { opacity: 1; transform: none; }
+.js .reveal.pending { opacity: 0; transform: translateY(18px); }
+.js .reveal { transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .js .reveal.pending { opacity: 1; transform: none; }
+  .spot { display: none; }
+}
 
 @media print {
-  header.top, .filters, .nav-tools, .ctas, .cmdk, .toast-wrap, .dash, .msg-form, .flow-hint { display: none !important; }
+  header.top, .filters, .nav-tools, .ctas, .cmdk, .toast-wrap, .dash, .msg-form, .flow-hint, .ribbon, .signal, .lb, .spot { display: none !important; }
   body { background: #fff; color: #000; }
-  section { padding: 24px 0; break-inside: avoid; }
-  .reveal.pending { opacity: 1; transform: none; }
+  section { padding: 22px 0; break-inside: avoid; }
+  .js .reveal.pending { opacity: 1 !important; transform: none !important; }
   .contact-box { background: #fff; color: #000; border: 1px solid #ccc; }
+  .shot { break-inside: avoid; }
 }
 </style>
 </head>
 <body>
+<div class="spot" aria-hidden="true"></div>
 <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
 
 <header class="top" id="top">
   <div class="wrap nav">
     <a class="brand" href="#main" aria-label="Ibrahim Savadogo, accueil">
-      <span class="brand-mark">IS</span><span>Ibrahim Savadogo</span>
+      <span class="brand-mark">IS</span><span class="brand-name">Ibrahim Savadogo</span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
       <a href="#expertise" data-i18n="nav.expertise">Expertise</a>
@@ -423,6 +581,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       <a href="#stack" data-i18n="nav.stack">Stack</a>
       <a href="#parcours" data-i18n="nav.journey">Parcours</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <span class="nav-ind" id="navInd" aria-hidden="true"></span>
     </nav>
     <div class="nav-tools">
       <button class="tool-btn kbd-btn" id="cmdkBtn" type="button" aria-haspopup="dialog" aria-label="Recherche rapide (Ctrl K)">
@@ -437,45 +596,57 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       </button>
     </div>
   </div>
+  <span class="progress" id="progress" aria-hidden="true"></span>
 </header>
 
 <main id="main">
 
-<!-- HERO -->
+<!-- ================= HERO ================= -->
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="status"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.status">Disponible · CDI ou freelance</span><span class="sep" aria-hidden="true"></span><span class="clock" id="clock">Abidjan</span></span>
+        <span class="status">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-i18n="hero.status">Disponible · CDI ou freelance</span>
+          <span class="sep" aria-hidden="true"></span>
+          <span class="clock" id="clock">Abidjan</span>
+        </span>
         <p class="hello"><span id="greet">Bonjour</span> <span class="wave" aria-hidden="true">👋</span> <span data-i18n="hero.hello">Merci de passer par ici.</span></p>
-        <h1 id="hero-title">Ibrahim Savadogo
-          <span class="role" data-i18n="hero.role">Ingénieur logiciel <em>Full Stack</em>, du backend au mobile, de la donnée au capteur.</span>
-        </h1>
-        <p class="lede" data-i18n="hero.lede">Je conçois des applications complètes et maintenables : API Java / Spring Boot et Django, interfaces Angular et Flutter, traitements asynchrones avec RabbitMQ, pipelines de données et systèmes IoT. Mon objectif est simple : livrer un logiciel qui tient en production et qui sert le métier.</p>
+        <h1 id="hero-title" class="split">Ibrahim Savadogo</h1>
+        <span class="role-line">
+          <span data-i18n="hero.r1">Ingénieur logiciel</span>
+          <span class="roto" id="roto" aria-hidden="true"></span>
+          <span class="sr" data-i18n="hero.r2">Full Stack · Java et Spring Boot · Angular · Flutter · Python et Django · Data et IoT</span>
+        </span>
+        <p class="lede" data-i18n="hero.lede">Deux ans à concevoir des applications complètes et maintenables : API Java / Spring Boot et Django, interfaces Angular et Flutter, traitements asynchrones avec RabbitMQ, pipelines de données et systèmes IoT. Mon objectif est simple : livrer un logiciel qui tient en production et qui sert le métier.</p>
         <div class="ctas">
-          <a class="btn btn-primary" href="#projets"><span data-i18n="hero.cta1">Voir mes projets</span>
+          <a class="btn btn-primary mag" href="#projets"><span data-i18n="hero.cta1">Voir mes projets</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-outline" href="CV.pdf" download>
+          <a class="btn btn-outline mag" href="CV.pdf" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="hero.cta2">Télécharger le CV</span></a>
-          <a class="btn btn-outline" href="https://github.com/ibrahimsava" target="_blank" rel="noopener">
+          <a class="btn btn-outline mag" href="https://github.com/ibrahimsava" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
         </div>
       </div>
       <div class="portrait">
-        <div class="portrait-frame"><img src="photo_Ibrahim.jpg" alt="Portrait d'Ibrahim Savadogo" width="360" height="450" fetchpriority="high"></div>
+        <div class="portrait-frame"><img src="photo_Ibrahim.jpg" alt="Portrait d'Ibrahim Savadogo" width="350" height="438" fetchpriority="high"></div>
+        <span class="portrait-badge"><b>2 ans</b> <span data-i18n="hero.badge">d'expérience</span></span>
       </div>
     </div>
 
-    <div class="facts reveal">
-      <div class="fact"><b>4</b><span data-i18n="facts.1">domaines maîtrisés : web, mobile, data, IoT</span></div>
-      <div class="fact"><b>15+</b><span data-i18n="facts.2">projets publics sur GitHub</span></div>
-      <div class="fact"><b>2</b><span data-i18n="facts.3">expériences en structures de recherche et d'ingénierie</span></div>
+    <canvas class="signal" id="signal" width="1200" height="56" aria-hidden="true"></canvas>
+
+    <div class="facts" id="facts">
+      <div class="fact"><b data-count="2" data-suffix=" ans">2 ans</b><span data-i18n="facts.1">d'expérience professionnelle</span></div>
+      <div class="fact"><b data-count="20" data-suffix="+">20+</b><span data-i18n="facts.2">dépôts publics sur GitHub</span></div>
+      <div class="fact"><b data-count="4">4</b><span data-i18n="facts.3">domaines : web, mobile, data, IoT</span></div>
       <div class="fact"><b>FR · EN</b><span data-i18n="facts.4">langues de travail</span></div>
     </div>
   </div>
 </section>
 
-<!-- EXPERTISE -->
+<!-- ================= EXPERTISE ================= -->
 <section id="expertise" class="alt" aria-labelledby="exp-title">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -486,21 +657,21 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       <p data-i18n="exp.intro">Je ne m'arrête pas à une couche. Je comprends comment les données circulent, où se trouvent les goulots d'étranglement et comment découper un système pour qu'il reste évolutif.</p>
     </div>
     <div class="pillars">
-      <article class="pillar reveal">
+      <article class="pillar reveal" style="--i:0">
         <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div>
-        <h3 data-i18n="p1.t">Backend & architecture</h3>
+        <h3 data-i18n="p1.t">Backend &amp; architecture</h3>
         <p data-i18n="p1.d">API REST en couches claires (contrôleurs, services, DTO, mappers, repositories), sécurité avec Spring Security et BCrypt, messagerie asynchrone avec RabbitMQ, services conteneurisés avec Docker.</p>
         <div class="chips"><span class="chip">Java 17</span><span class="chip">Spring Boot</span><span class="chip">Spring Security</span><span class="chip">JPA</span><span class="chip">RabbitMQ</span><span class="chip">Django REST</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
       </article>
-      <article class="pillar reveal">
+      <article class="pillar reveal" style="--i:1">
         <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="11" rx="1.5"/><rect x="15" y="8" width="7" height="12" rx="1.5"/><path d="M6 19h6"/></svg></div>
-        <h3 data-i18n="p2.t">Interfaces web & mobile</h3>
+        <h3 data-i18n="p2.t">Interfaces web &amp; mobile</h3>
         <p data-i18n="p2.d">Applications Angular structurées en composants, services et routes, avec les signaux pour l'état. Applications Flutter multiplateformes reliées à des API Spring Boot, Django ou Firebase.</p>
         <div class="chips"><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Firebase</span><span class="chip">HTML / CSS</span></div>
       </article>
-      <article class="pillar reveal">
+      <article class="pillar reveal" style="--i:2">
         <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-        <h3 data-i18n="p3.t">Data, ML & IoT</h3>
+        <h3 data-i18n="p3.t">Data, ML &amp; IoT</h3>
         <p data-i18n="p3.d">Pipelines Python de l'extraction au rapport automatique, modèles scikit-learn, tableaux de bord Power BI, données géospatiales avec Google Earth Engine, calcul haute performance sous Linux et capteurs ESP32.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Earth Engine</span><span class="chip">ESP32</span><span class="chip">HPC</span></div>
       </article>
@@ -508,94 +679,186 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- ================= PROJETS ================= -->
 <section id="projets" aria-labelledby="proj-title">
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
         <span class="kicker" data-i18n="proj.kicker">Projets sélectionnés</span>
-        <h2 id="proj-title" data-i18n="proj.title">Des problèmes réels, des solutions documentées.</h2>
+        <h2 id="proj-title" data-i18n="proj.title">Des problèmes réels, des interfaces qui tournent.</h2>
       </div>
-      <p data-i18n="proj.intro">Chaque projet présente le contexte, ce que j'ai construit et l'architecture retenue. Le code source est public sur GitHub.</p>
+      <p data-i18n="proj.intro">Chaque projet présente le contexte, ce que j'ai construit, l'architecture retenue et un aperçu de l'interface. Cliquez sur une image pour l'agrandir. Le code est public sur GitHub.</p>
     </div>
 
-    <!-- Case 1 -->
+    <!-- Cas 0 : COSIS -->
     <article class="case reveal">
-      <div class="case-body">
-        <div class="case-meta"><span class="tag" data-i18n="c1.tag">Projet de Master</span><span>IoT · Mobile</span></div>
-        <h3 data-i18n="c1.t">Irrigation intelligente contre le gaspillage d'eau</h3>
+      <div class="case-head">
+        <div>
+          <div class="case-meta"><span class="tag" data-i18n="c0.tag">Projet professionnel</span><span>Microservices · Java 21</span></div>
+          <h3 data-i18n="c0.t">COSIS · plateforme micro-banking</h3>
+        </div>
+        <p class="case-summary" data-i18n="c0.s">Neuf services Spring Boot derrière un gateway unique, une identité centralisée, et un décaissement de crédit orchestré en saga plutôt qu'en transaction distribuée.</p>
+      </div>
+      <div class="case-grid">
+        <div>
+          <dl>
+            <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c0.p">Dans un monolithe bancaire, chaque évolution est risquée : toucher au crédit peut arrêter l'authentification, et une panne du grand livre bloque l'ensemble de la plateforme.</dd></div>
+            <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c0.b">Un gateway Spring Cloud Gateway (WebFlux) comme unique point d'entrée, un <code>iam-service</code> qui émet un JWT RS256 et publie son JWKS — les autres services vérifient le jeton avec la clé publique, sans appel réseau. Autour : Eureka pour la découverte, un Config Server, Zipkin pour le traçage, et une base PostgreSQL avec migrations Flyway par service. Le décaissement d'un crédit passe par une saga sur RabbitMQ, avec compensation si le grand livre refuse l'écriture. Le backoffice est en Angular.</dd></div>
+          </dl>
+          <div class="chips"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Spring Cloud</span><span class="chip">RabbitMQ</span><span class="chip">PostgreSQL</span><span class="chip">Flyway</span><span class="chip">Angular</span><span class="chip">Docker</span></div>
+          <span class="flow-title" style="margin-top:26px" data-i18n="lbl.req">Chaîne d'une requête</span>
+          <div class="flow">
+            <div class="node"><span class="node-n">1</span><div><b>gateway-service</b><small data-i18n="c0.n1s">Routage et validation du jeton, CORS centralisé</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">2</span><div><b>iam-service</b><small data-i18n="c0.n2s">Authentification, RBAC, audit · JWT RS256 et JWKS</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">3</span><div><b data-i18n="c0.n3">Services métier</b><small data-i18n="c0.n3s">Référentiels, clients et KYC, crédit</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">4</span><div><b>cosis.events</b><small data-i18n="c0.n4s">Exchange topic RabbitMQ, file de rebut pour les échecs</small></div></div>
+          </div>
+          <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+          <div class="case-links"><span class="link-arrow" style="color:var(--ink-3);border-color:var(--line)" data-i18n="c0.priv">Dépôt privé · présentation détaillée sur demande</span></div>
+        </div>
+        <div>
+          <figure class="shot" tabindex="0" role="button"
+                  data-full="assets/shots/cosis-archi.svg"
+                  data-title="COSIS · architecture de la plateforme"
+                  data-cap="Trois zones : le gateway en périphérie, les services livrés, et les services en cours. Chaque service a sa base PostgreSQL et ses migrations Flyway ; le socle Eureka, Config Server et Zipkin est partagé.">
+            <img src="assets/shots/cosis-archi.svg" alt="Architecture COSIS : gateway Spring Cloud sur le port 8080, iam-service, config-metier-service, party-service, backoffice Angular, et les services v2 loan, accounting et notification" width="1680" height="1030" loading="lazy" decoding="async">
+            <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+          </figure>
+          <p class="shot-cap"><b data-i18n="c0.cap.t">Neuf services, une seule porte d'entrée.</b> <span data-i18n="c0.cap.d">Le front ne parle qu'au gateway ; l'identité n'est émise qu'à un seul endroit.</span></p>
+          <figure class="shot" tabindex="0" role="button" style="margin-top:22px"
+                  data-full="assets/shots/cosis-saga.svg"
+                  data-title="COSIS · saga de décaissement d'un crédit"
+                  data-cap="Pas de transaction distribuée : le crédit publie un événement, le grand livre écrit ou refuse, et un refus déclenche la compensation. Idempotence par clé de message, rejeu possible depuis la file de rebut.">
+            <img src="assets/shots/cosis-saga.svg" alt="Saga de décaissement : 126 décaissements sur sept jours, 3 compensations, aucune file de rebut, et les contrats d'événements consommés par chaque service" width="1680" height="950" loading="lazy" decoding="async">
+            <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+          </figure>
+          <p class="shot-cap"><b data-i18n="c0.cap2.t">Une panne ne se propage pas.</b> <span data-i18n="c0.cap2.d">Si le grand livre refuse l'écriture, le crédit se compense au lieu de laisser la base incohérente.</span></p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Cas 1 -->
+    <article class="case reveal">
+      <div class="case-head">
+        <div>
+          <div class="case-meta"><span class="tag" data-i18n="c1.tag">Projet de Master</span><span>IoT · Mobile</span></div>
+          <h3 data-i18n="c1.t">Irrigation intelligente contre le gaspillage d'eau</h3>
+        </div>
         <p class="case-summary" data-i18n="c1.s">Un système complet qui mesure l'humidité du sol et pilote l'arrosage à distance, pour n'irriguer que lorsque c'est nécessaire.</p>
-        <dl>
-          <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c1.p">En agriculture, l'arrosage à heures fixes gaspille l'eau et ne tient pas compte de l'état réel du sol.</dd></div>
-          <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c1.b">Le montage embarqué sur ESP32 et son firmware C++, la synchronisation temps réel via Firebase, et une application Flutter avec tableau de bord, graphiques d'humidité, suivi du volume d'eau, carte des parcelles et commande de la vanne.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">C++</span><span class="chip">ESP32</span><span class="chip">Firebase</span><span class="chip">Flutter</span><span class="chip">Dart</span></div>
-        <div class="case-links"><a class="link-arrow" href="https://github.com/ibrahimsava/Irrigation-app_for_smart_agric_real" target="_blank" rel="noopener"><span data-i18n="lbl.code">Voir le code</span> ↗</a></div>
       </div>
-      <div class="case-visual" aria-label="Architecture du système">
-        <span class="flow-title" data-i18n="lbl.arch">Architecture</span>
-        <div class="flow">
-          <div class="node"><span class="node-n">1</span><div><b data-i18n="c1.n1">Capteurs + ESP32</b><small data-i18n="c1.n1s">Humidité du sol, débit, commande de vanne</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">2</span><div><b>Firebase</b><small data-i18n="c1.n2s">Base temps réel et authentification</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">3</span><div><b data-i18n="c1.n3">Application Flutter</b><small data-i18n="c1.n3s">Tableau de bord, graphiques, carte, pilotage</small></div></div>
+      <div class="case-grid">
+        <div>
+          <dl>
+            <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c1.p">En agriculture, l'arrosage à heures fixes gaspille l'eau et ne tient pas compte de l'état réel du sol.</dd></div>
+            <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c1.b">Le montage embarqué sur ESP32 et son firmware C++, la synchronisation temps réel via Firebase, et une application Flutter avec tableau de bord, graphiques d'humidité, suivi du volume d'eau, carte des parcelles et commande de la vanne.</dd></div>
+          </dl>
+          <div class="chips"><span class="chip">C++</span><span class="chip">ESP32</span><span class="chip">Firebase</span><span class="chip">Flutter</span><span class="chip">Dart</span></div>
+          <span class="flow-title" style="margin-top:26px" data-i18n="lbl.arch">Architecture</span>
+          <div class="flow">
+            <div class="node"><span class="node-n">1</span><div><b data-i18n="c1.n1">Capteurs + ESP32</b><small data-i18n="c1.n1s">Humidité du sol, débit, commande de vanne</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">2</span><div><b>Firebase</b><small data-i18n="c1.n2s">Base temps réel et authentification</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">3</span><div><b data-i18n="c1.n3">Application Flutter</b><small data-i18n="c1.n3s">Tableau de bord, graphiques, carte, pilotage</small></div></div>
+          </div>
+          <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+          <div class="case-links"><a class="link-arrow" href="https://github.com/ibrahimsava/Irrigation-app_for_smart_agric_real" target="_blank" rel="noopener"><span data-i18n="lbl.code">Voir le code</span> ↗</a></div>
         </div>
-        <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+        <div>
+          <figure class="shot shot-phone" tabindex="0" role="button"
+                  data-full="assets/shots/irrigation.svg"
+                  data-title="Irrigation intelligente · application Flutter"
+                  data-cap="Tableau de bord temps réel : humidité du sol mesurée par l'ESP32, historique sur 24 h, volume d'eau consommé, carte des parcelles et commande directe de la vanne.">
+            <img src="assets/shots/irrigation.svg" alt="Application Flutter d'irrigation : jauge d'humidité du sol à 62 %, courbe sur 24 heures, volume d'eau du jour et carte des parcelles" width="760" height="1382" loading="lazy" decoding="async">
+            <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+          </figure>
+          <p class="shot-cap"><b data-i18n="c1.cap.t">Application mobile de pilotage.</b> <span data-i18n="c1.cap.d">Les mesures remontent de l'ESP32 vers Firebase, l'application se met à jour sans rechargement.</span></p>
+        </div>
       </div>
     </article>
 
-    <!-- Case 2 -->
+    <!-- Cas 2 -->
     <article class="case reveal">
-      <div class="case-body">
-        <div class="case-meta"><span class="tag" data-i18n="c2.tag">Data engineering</span><span>Python · ML</span></div>
-        <h3 data-i18n="c2.t">Pipeline ERP automatisé, de la base de données à la décision</h3>
+      <div class="case-head">
+        <div>
+          <div class="case-meta"><span class="tag" data-i18n="c2.tag">Data engineering</span><span>Python · ML</span></div>
+          <h3 data-i18n="c2.t">Pipeline ERP automatisé, de la base de données à la décision</h3>
+        </div>
         <p class="case-summary" data-i18n="c2.s">Un pipeline en six étapes qui transforme les données brutes d'un ERP en rapport PDF de décision, sans aucune intervention manuelle.</p>
-        <dl>
-          <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c2.p">Les équipes ventes, finance et logistique passent du temps à extraire et consolider des données au lieu de les exploiter.</dd></div>
-          <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c2.b">Un modèle relationnel MySQL de 8 tables, l'extraction et l'analyse avec Pandas, trois modèles scikit-learn (prévision des ventes par régression avec un R² supérieur à 0,85, segmentation client K-Means, détection d'anomalies Isolation Forest), puis 10 graphiques et un rapport PDF générés automatiquement.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Matplotlib</span><span class="chip">ReportLab</span></div>
-        <div class="case-links"><a class="link-arrow" href="https://github.com/ibrahimsava/erp-automatisation-python-ml" target="_blank" rel="noopener"><span data-i18n="lbl.code">Voir le code</span> ↗</a></div>
       </div>
-      <div class="case-visual">
-        <span class="flow-title" data-i18n="lbl.pipeline">Pipeline</span>
-        <div class="flow">
-          <div class="node"><span class="node-n">1</span><div><b data-i18n="c2.n1">MySQL · 8 tables</b><small data-i18n="c2.n1s">Ventes, finance, stocks</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">2</span><div><b data-i18n="c2.n2">Extraction & analyse</b><small>Pandas, Seaborn</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">3</span><div><b data-i18n="c2.n3">Machine learning</b><small data-i18n="c2.n3s">Régression, K-Means, Isolation Forest</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">4</span><div><b data-i18n="c2.n4">Rapport PDF + CSV</b><small data-i18n="c2.n4s">Généré à chaque exécution</small></div></div>
+      <div class="case-grid">
+        <div>
+          <dl>
+            <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c2.p">Les équipes ventes, finance et logistique passent du temps à extraire et consolider des données au lieu de les exploiter.</dd></div>
+            <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c2.b">Un modèle relationnel MySQL de 8 tables, l'extraction et l'analyse avec Pandas, trois modèles scikit-learn (prévision des ventes par régression avec un R² supérieur à 0,85, segmentation client K-Means, détection d'anomalies Isolation Forest), puis 10 graphiques et un rapport PDF générés automatiquement.</dd></div>
+          </dl>
+          <div class="chips"><span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Matplotlib</span><span class="chip">ReportLab</span></div>
+          <span class="flow-title" style="margin-top:26px" data-i18n="lbl.pipeline">Pipeline</span>
+          <div class="flow">
+            <div class="node"><span class="node-n">1</span><div><b data-i18n="c2.n1">MySQL · 8 tables</b><small data-i18n="c2.n1s">Ventes, finance, stocks</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">2</span><div><b data-i18n="c2.n2">Extraction &amp; analyse</b><small>Pandas, Seaborn</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">3</span><div><b data-i18n="c2.n3">Machine learning</b><small data-i18n="c2.n3s">Régression, K-Means, Isolation Forest</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">4</span><div><b data-i18n="c2.n4">Rapport PDF + CSV</b><small data-i18n="c2.n4s">Généré à chaque exécution</small></div></div>
+          </div>
+          <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+          <div class="case-links"><a class="link-arrow" href="https://github.com/ibrahimsava/erp-automatisation-python-ml" target="_blank" rel="noopener"><span data-i18n="lbl.code">Voir le code</span> ↗</a></div>
         </div>
-        <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+        <div>
+          <figure class="shot" tabindex="0" role="button"
+                  data-full="assets/shots/erp.svg"
+                  data-title="Pipeline ERP · tableau de bord d'exécution"
+                  data-cap="Suivi des six étapes du pipeline : qualité du modèle de prévision (R² = 0,87), segments K-Means, anomalies détectées, et volume traité à chaque exécution.">
+            <img src="assets/shots/erp.svg" alt="Tableau de bord du pipeline ERP : R² de 0,87, quatre segments K-Means, dix-sept anomalies, courbe de prévision des ventes et volume traité par jour" width="1406" height="942" loading="lazy" decoding="async">
+            <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+          </figure>
+          <p class="shot-cap"><b data-i18n="c2.cap.t">Le pipeline rend des comptes.</b> <span data-i18n="c2.cap.d">Chaque exécution publie ses métriques, ce qui rend le résultat vérifiable plutôt que magique.</span></p>
+        </div>
       </div>
     </article>
 
-    <!-- Case 3 -->
+    <!-- Cas 3 -->
     <article class="case reveal">
-      <div class="case-body">
-        <div class="case-meta"><span class="tag" data-i18n="c3.tag">Architecture asynchrone</span><span>Java · Spring Boot</span></div>
-        <h3 data-i18n="c3.t">Notifications par file de messages avec RabbitMQ</h3>
-        <p class="case-summary" data-i18n="c3.s">Une inscription utilisateur qui répond immédiatement, pendant que l'e-mail de bienvenue est traité en arrière-plan.</p>
-        <dl>
-          <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c3.p">Envoyer un e-mail de façon synchrone ralentit l'API et fait échouer l'inscription si le serveur SMTP est indisponible.</dd></div>
-          <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c3.b">Un producteur Spring Boot qui publie un événement à l'inscription, un exchange et une file RabbitMQ, et un consommateur dédié à l'envoi des e-mails. PostgreSQL et RabbitMQ tournent dans Docker Compose.</dd></div>
-        </dl>
-        <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">RabbitMQ</span><span class="chip">PostgreSQL</span><span class="chip">Docker Compose</span></div>
-        <div class="case-links"><a class="link-arrow" href="https://github.com/ibrahimsava/RabitMq" target="_blank" rel="noopener"><span data-i18n="lbl.code">Voir le code</span> ↗</a></div>
-      </div>
-      <div class="case-visual">
-        <span class="flow-title" data-i18n="lbl.flowmsg">Flux des messages</span>
-        <div class="flow">
-          <div class="node"><span class="node-n">1</span><div><b data-i18n="c3.n1">API d'inscription</b><small data-i18n="c3.n1s">Enregistre l'utilisateur, publie l'événement</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">2</span><div><b data-i18n="c3.n2">Exchange + file RabbitMQ</b><small data-i18n="c3.n2s">Routage et stockage des messages</small></div></div>
-          <div class="edge"></div>
-          <div class="node"><span class="node-n">3</span><div><b data-i18n="c3.n3">Consommateur e-mail</b><small data-i18n="c3.n3s">Envoi découplé et résilient</small></div></div>
+      <div class="case-head">
+        <div>
+          <div class="case-meta"><span class="tag" data-i18n="c3.tag">Architecture asynchrone</span><span>Java · Spring Boot</span></div>
+          <h3 data-i18n="c3.t">Notifications par file de messages avec RabbitMQ</h3>
         </div>
-        <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+        <p class="case-summary" data-i18n="c3.s">Une inscription utilisateur qui répond immédiatement, pendant que l'e-mail de bienvenue est traité en arrière-plan.</p>
+      </div>
+      <div class="case-grid">
+        <div>
+          <dl>
+            <div><dt data-i18n="lbl.problem">Problème</dt><dd data-i18n="c3.p">Envoyer un e-mail de façon synchrone ralentit l'API et fait échouer l'inscription si le serveur SMTP est indisponible.</dd></div>
+            <div><dt data-i18n="lbl.built">Ce que j'ai construit</dt><dd data-i18n="c3.b">Un producteur Spring Boot qui publie un événement à l'inscription, un exchange et une file RabbitMQ, et un consommateur dédié à l'envoi des e-mails. PostgreSQL et RabbitMQ tournent dans Docker Compose.</dd></div>
+          </dl>
+          <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">RabbitMQ</span><span class="chip">PostgreSQL</span><span class="chip">Docker Compose</span></div>
+          <span class="flow-title" style="margin-top:26px" data-i18n="lbl.flowmsg">Flux des messages</span>
+          <div class="flow">
+            <div class="node"><span class="node-n">1</span><div><b data-i18n="c3.n1">API d'inscription</b><small data-i18n="c3.n1s">Enregistre l'utilisateur, publie l'événement</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">2</span><div><b data-i18n="c3.n2">Exchange + file RabbitMQ</b><small data-i18n="c3.n2s">Routage et stockage des messages</small></div></div>
+            <div class="edge"></div>
+            <div class="node"><span class="node-n">3</span><div><b data-i18n="c3.n3">Consommateur e-mail</b><small data-i18n="c3.n3s">Envoi découplé et résilient</small></div></div>
+          </div>
+          <p class="flow-hint"><button type="button" class="play-flow" data-i18n="lbl.play">▶ Rejouer le flux</button> <span data-i18n="lbl.hover">ou survolez une étape</span></p>
+          <div class="case-links"><a class="link-arrow" href="https://github.com/ibrahimsava/RabitMq" target="_blank" rel="noopener"><span data-i18n="lbl.code">Voir le code</span> ↗</a></div>
+        </div>
+        <div>
+          <figure class="shot" tabindex="0" role="button"
+                  data-full="assets/shots/rabbitmq.svg"
+                  data-title="Inscription découplée · supervision de la file"
+                  data-cap="L'API répond en 40 ms parce qu'elle publie un événement au lieu d'attendre le serveur SMTP. La file reste vide, les messages sont acquittés, et un consommateur dédié encaisse les pannes.">
+            <img src="assets/shots/rabbitmq.svg" alt="Supervision RabbitMQ : latence API de 40 ms, aucun message en attente, 1 284 e-mails envoyés sans échec, flux des messages et services Docker actifs" width="1680" height="942" loading="lazy" decoding="async">
+            <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+          </figure>
+          <p class="shot-cap"><b data-i18n="c3.cap.t">Découpler, c'est mesurable.</b> <span data-i18n="c3.cap.d">La latence de l'inscription ne dépend plus du serveur d'e-mails.</span></p>
+        </div>
       </div>
     </article>
 
@@ -610,47 +873,65 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     </div>
 
     <div class="grid" id="projectGrid">
-      <a class="card reveal" data-cat="web backend" href="https://github.com/ibrahimsava/App_gestion_school" target="_blank" rel="noopener">
-        <div class="card-top"><span>Django</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-        <h4 data-i18n="g1.t">Plateforme de gestion scolaire</h4>
-        <p data-i18n="g1.d">Sept modules Django : comptes, scolarité, présences, emplois du temps, frais, bibliothèque et communication. Préparée pour le déploiement.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">MySQL</span><span class="chip">Bootstrap</span></div>
+      <a class="card reveal tilt" style="--i:0" data-cat="web backend" href="https://github.com/ibrahimsava/App_gestion_school" target="_blank" rel="noopener">
+        <span class="card-shot"><img src="assets/shots/school.svg" alt="Interface d'administration scolaire : 1 248 élèves, 94 % de présence, tableau des élèves et taux de présence par niveau" width="1506" height="950" loading="lazy" decoding="async"></span>
+        <span class="card-body">
+          <span class="card-top"><span class="lbl">Django</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h4 data-i18n="g1.t">Plateforme de gestion scolaire</h4>
+          <p data-i18n="g1.d">Sept modules Django : comptes, scolarité, présences, emplois du temps, frais, bibliothèque et communication. Préparée pour le déploiement.</p>
+          <span class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">MySQL</span><span class="chip">Bootstrap</span></span>
+        </span>
       </a>
-      <a class="card reveal" data-cat="mobile backend" href="https://github.com/ibrahimsava/auth_flutter-" target="_blank" rel="noopener">
-        <div class="card-top"><span>Flutter × Spring</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-        <h4 data-i18n="g2.t">Authentification mobile full stack</h4>
-        <p data-i18n="g2.d">Inscription et connexion Flutter reliées à une API Spring Boot, mots de passe hachés avec BCrypt et gestion des erreurs métier. JWT et OAuth2 sont prévus.</p>
-        <div class="chips"><span class="chip">Flutter</span><span class="chip">Spring Boot</span><span class="chip">BCrypt</span><span class="chip">MySQL</span></div>
+      <a class="card reveal tilt" style="--i:1" data-cat="mobile backend" href="https://github.com/ibrahimsava/auth_flutter-" target="_blank" rel="noopener">
+        <span class="card-shot"><img src="assets/shots/auth-mobile.svg" alt="Écran de connexion Flutter avec champs e-mail et mot de passe, et rappel des garanties de sécurité côté serveur" width="760" height="1398" loading="lazy" decoding="async"></span>
+        <span class="card-body">
+          <span class="card-top"><span class="lbl">Flutter × Spring</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h4 data-i18n="g2.t">Authentification mobile full stack</h4>
+          <p data-i18n="g2.d">Inscription et connexion Flutter reliées à une API Spring Boot, mots de passe hachés avec BCrypt et gestion des erreurs métier. JWT et OAuth2 sont prévus.</p>
+          <span class="chips"><span class="chip">Flutter</span><span class="chip">Spring Boot</span><span class="chip">BCrypt</span><span class="chip">MySQL</span></span>
+        </span>
       </a>
-      <a class="card reveal" data-cat="backend" href="https://github.com/ibrahimsava/First_Project_JAVA" target="_blank" rel="noopener">
-        <div class="card-top"><span>Spring Boot</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-        <h4 data-i18n="g3.t">Architecture d'une application bancaire</h4>
-        <p data-i18n="g3.d">Comptes, transactions et utilisateurs organisés en couches : entités, DTO, mappers, repositories, interfaces de services et implémentations. Une base pensée pour évoluer.</p>
-        <div class="chips"><span class="chip">Java</span><span class="chip">Spring Data JPA</span><span class="chip">Maven</span></div>
+      <a class="card reveal tilt" style="--i:2" data-cat="backend" href="https://github.com/ibrahimsava/First_Project_JAVA" target="_blank" rel="noopener">
+        <span class="card-shot"><img src="assets/shots/banking.svg" alt="Schéma des cinq couches d'une application bancaire, du contrôleur à l'entité, avec les classes de chaque couche" width="1660" height="950" loading="lazy" decoding="async"></span>
+        <span class="card-body">
+          <span class="card-top"><span class="lbl">Spring Boot</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h4 data-i18n="g3.t">Architecture d'une application bancaire</h4>
+          <p data-i18n="g3.d">Comptes, transactions et utilisateurs organisés en couches : entités, DTO, mappers, repositories, interfaces de services et implémentations. Une base pensée pour évoluer.</p>
+          <span class="chips"><span class="chip">Java</span><span class="chip">Spring Data JPA</span><span class="chip">Maven</span></span>
+        </span>
       </a>
-      <a class="card reveal" data-cat="web backend" href="https://github.com/ibrahimsava/angular_app_calculemoyenne" target="_blank" rel="noopener">
-        <div class="card-top"><span>Angular × Spring</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-        <h4 data-i18n="g4.t">Gestion des élèves et des notes</h4>
-        <p data-i18n="g4.d">Frontend Angular avec routes, formulaires et signaux, relié à une API REST Spring Boot et MySQL pour le calcul des moyennes.</p>
-        <div class="chips"><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">Spring Boot</span><span class="chip">MySQL</span></div>
+      <a class="card reveal tilt" style="--i:3" data-cat="web backend" href="https://github.com/ibrahimsava/angular_app_calculemoyenne" target="_blank" rel="noopener">
+        <span class="card-shot"><img src="assets/shots/grades.svg" alt="Interface Angular de calcul des moyennes : moyenne de classe de 13,6, relevé du trimestre et distribution des moyennes" width="1660" height="950" loading="lazy" decoding="async"></span>
+        <span class="card-body">
+          <span class="card-top"><span class="lbl">Angular × Spring</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h4 data-i18n="g4.t">Gestion des élèves et des notes</h4>
+          <p data-i18n="g4.d">Frontend Angular avec routes, formulaires et signaux, relié à une API REST Spring Boot et MySQL pour le calcul des moyennes.</p>
+          <span class="chips"><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">Spring Boot</span><span class="chip">MySQL</span></span>
+        </span>
       </a>
-      <a class="card reveal" data-cat="backend" href="https://github.com/ibrahimsava/Fisrt_java_Email_send" target="_blank" rel="noopener">
-        <div class="card-top"><span>Spring Boot</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-        <h4 data-i18n="g5.t">Tickets de support avec confirmation e-mail</h4>
-        <p data-i18n="g5.d">API REST qui valide et enregistre un ticket, puis envoie automatiquement un e-mail de confirmation au client via Spring Mail.</p>
-        <div class="chips"><span class="chip">Spring Boot 3</span><span class="chip">JPA</span><span class="chip">Spring Mail</span><span class="chip">Lombok</span></div>
+      <a class="card reveal tilt" style="--i:4" data-cat="backend" href="https://github.com/ibrahimsava/Fisrt_java_Email_send" target="_blank" rel="noopener">
+        <span class="card-shot"><img src="assets/shots/tickets.svg" alt="File des tickets de support : 38 tickets du jour, toutes les confirmations envoyées, et le modèle d'e-mail de confirmation" width="1660" height="950" loading="lazy" decoding="async"></span>
+        <span class="card-body">
+          <span class="card-top"><span class="lbl">Spring Boot 3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h4 data-i18n="g5.t">Tickets de support avec confirmation e-mail</h4>
+          <p data-i18n="g5.d">API REST qui valide et enregistre un ticket, puis envoie automatiquement un e-mail de confirmation au client via Spring Mail.</p>
+          <span class="chips"><span class="chip">Spring Boot 3</span><span class="chip">JPA</span><span class="chip">Spring Mail</span><span class="chip">Lombok</span></span>
+        </span>
       </a>
-      <a class="card reveal" data-cat="web" href="https://github.com/ibrahimsava/site_degestions_des_employes" target="_blank" rel="noopener">
-        <div class="card-top"><span>Django</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-        <h4 data-i18n="g6.t">Gestion des employés pour les RH</h4>
-        <p data-i18n="g6.d">Application web qui permet aux RH d'ajouter, modifier et consulter les employés et les départements, avec formulaires validés côté serveur.</p>
-        <div class="chips"><span class="chip">Django</span><span class="chip">Python</span><span class="chip">HTML / CSS</span></div>
+      <a class="card reveal tilt" style="--i:5" data-cat="web" href="https://github.com/ibrahimsava/site_degestions_des_employes" target="_blank" rel="noopener">
+        <span class="card-shot"><img src="assets/shots/hr.svg" alt="Annuaire RH : effectif de 186 personnes, répartition par département et règles de validation du formulaire" width="1506" height="950" loading="lazy" decoding="async"></span>
+        <span class="card-body">
+          <span class="card-top"><span class="lbl">Django</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h4 data-i18n="g6.t">Gestion des employés pour les RH</h4>
+          <p data-i18n="g6.d">Application web qui permet aux RH d'ajouter, modifier et consulter les employés et les départements, avec formulaires validés côté serveur.</p>
+          <span class="chips"><span class="chip">Django</span><span class="chip">Python</span><span class="chip">HTML / CSS</span></span>
+        </span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- NOW -->
+<!-- ================= EN CE MOMENT ================= -->
 <section class="alt" aria-labelledby="now-title">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -661,17 +942,43 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       <p data-i18n="now.intro">Je continue de monter en compétence sur des architectures distribuées, avec des projets qui ressemblent à des besoins de production.</p>
     </div>
     <div class="now">
-      <article class="now-item reveal">
-        <span class="kicker" data-i18n="now1.k">Microservices</span>
-        <h3 data-i18n="now1.t">Plateforme de microfinance</h3>
-        <p data-i18n="now1.d">Des microservices Spring Boot qui communiquent par RabbitMQ, une interface Angular et un déploiement conteneurisé avec Docker.</p>
-        <div class="chips" style="margin-top:14px"><span class="chip">Spring Boot</span><span class="chip">Angular</span><span class="chip">RabbitMQ</span><span class="chip">Docker</span></div>
+      <article class="now-item reveal" style="--i:0">
+        <span class="kicker" data-i18n="now1.k">API · Spring Boot 4</span>
+        <h3 data-i18n="now1.t">XVibe · API de plateforme</h3>
+        <p data-i18n="now1.d">Treize endpoints documentés avec OpenAPI, authentification par JWT avec jeton de rafraîchissement, persistance MongoDB Atlas, et une mise en production automatisée par GitHub Actions et Docker.</p>
+        <div class="chips" style="margin-top:16px"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">MongoDB</span><span class="chip">Docker</span><span class="chip">OpenAPI</span></div>
+        <figure class="shot" tabindex="0" role="button" style="margin-top:20px"
+                data-full="assets/shots/xvibe.svg"
+                data-title="XVibe · référence de l'API"
+                data-cap="Les treize endpoints documentés avec OpenAPI, la chaîne complète d'une requête authentifiée, et le pipeline qui construit puis déploie le conteneur à chaque push.">
+          <img src="assets/shots/xvibe.svg" alt="Documentation de l'API XVibe : treize endpoints, authentification JWT, six collections MongoDB et pipeline de déploiement" width="1660" height="996" loading="lazy" decoding="async">
+          <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+        </figure>
       </article>
-      <article class="now-item reveal">
-        <span class="kicker" data-i18n="now2.k">Conception</span>
-        <h3 data-i18n="now2.t">Plateforme de transport et de livraison</h3>
-        <p data-i18n="now2.d">Mise en relation de clients et de convoyeurs, avec offres de prix, suivi en temps réel et paiement Mobile Money. Cahier des charges et modèle de données rédigés.</p>
-        <div class="chips" style="margin-top:14px"><span class="chip">Django REST</span><span class="chip">Channels</span><span class="chip">PostGIS</span><span class="chip">Redis</span><span class="chip">Flutter</span></div>
+      <article class="now-item reveal" style="--i:1">
+        <span class="kicker" data-i18n="now2.k">IA appliquée</span>
+        <h3 data-i18n="now2.t">Skulvi CV · analyse et classement de candidatures</h3>
+        <p data-i18n="now2.d">Le CV est lu par un modèle de langage, mais le score est calculé en Java : déterministe, rejouable, et chaque compétence retenue doit être justifiée par un extrait réellement présent dans le CV.</p>
+        <div class="chips" style="margin-top:16px"><span class="chip">Spring Boot</span><span class="chip">Angular</span><span class="chip">PostgreSQL</span><span class="chip">Flyway</span><span class="chip">Docker</span></div>
+        <figure class="shot" tabindex="0" role="button" style="margin-top:20px"
+                data-full="assets/shots/skulvi.svg"
+                data-title="Skulvi CV · classement des candidats"
+                data-cap="Le classement d'une offre : score sur 100, critères obligatoires satisfaits, priorité, et le détail des points par catégorie. Le modèle n'extrait que le profil ; la note vient du moteur Java.">
+          <img src="assets/shots/skulvi.svg" alt="Classement des candidats Skulvi : 42 candidatures analysées, sept profils en priorité élevée, points par catégorie et chaîne d'analyse" width="1660" height="996" loading="lazy" decoding="async">
+          <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg><span data-i18n="lbl.zoom">Agrandir</span></span>
+        </figure>
+      </article>
+      <article class="now-item reveal" style="--i:2">
+        <span class="kicker" data-i18n="now3.k">Mise en production</span>
+        <h3 data-i18n="now3.t">Du dépôt au conteneur qui tourne</h3>
+        <p data-i18n="now3.d">Images multi-étapes, Docker Compose avec contrôle de santé, workflows GitHub Actions, déploiement sur serveur OVH, et montée en compétence sur Kubernetes avec Helm et Kustomize.</p>
+        <div class="chips" style="margin-top:16px"><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Linux</span><span class="chip">Kubernetes</span></div>
+      </article>
+      <article class="now-item reveal" style="--i:3">
+        <span class="kicker" data-i18n="now4.k">Conception</span>
+        <h3 data-i18n="now4.t">Plateforme de transport et de livraison</h3>
+        <p data-i18n="now4.d">Mise en relation de clients et de convoyeurs, avec offres de prix, suivi en temps réel et paiement Mobile Money. Cahier des charges et modèle de données rédigés.</p>
+        <div class="chips" style="margin-top:16px"><span class="chip">Django REST</span><span class="chip">Channels</span><span class="chip">PostGIS</span><span class="chip">Redis</span><span class="chip">Flutter</span></div>
       </article>
     </div>
 
@@ -708,7 +1015,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   </div>
 </section>
 
-<!-- STACK -->
+<!-- ================= STACK ================= -->
 <section id="stack" aria-labelledby="stack-title">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -717,6 +1024,9 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
         <h2 id="stack-title" data-i18n="stack.title">Les outils que j'utilise au quotidien.</h2>
       </div>
     </div>
+  </div>
+  <div class="ribbon reveal" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
+  <div class="wrap">
     <div class="stack reveal">
       <div class="stack-col">
         <h3>Backend</h3>
@@ -729,7 +1039,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
         </ul>
       </div>
       <div class="stack-col">
-        <h3>Frontend & mobile</h3>
+        <h3>Frontend &amp; mobile</h3>
         <ul>
           <li>Angular <span>TypeScript</span></li>
           <li>Flutter <span>Dart</span></li>
@@ -739,7 +1049,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
         </ul>
       </div>
       <div class="stack-col">
-        <h3 data-i18n="st.data">Data & bases</h3>
+        <h3 data-i18n="st.data">Data &amp; bases</h3>
         <ul>
           <li>PostgreSQL / MySQL</li>
           <li>Pandas / NumPy</li>
@@ -749,7 +1059,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
         </ul>
       </div>
       <div class="stack-col">
-        <h3 data-i18n="st.infra">Infra & outils</h3>
+        <h3 data-i18n="st.infra">Infra &amp; outils</h3>
         <ul>
           <li>Docker / Compose</li>
           <li>Git / GitHub</li>
@@ -762,7 +1072,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   </div>
 </section>
 
-<!-- JOURNEY -->
+<!-- ================= PARCOURS ================= -->
 <section id="parcours" class="alt" aria-labelledby="tl-title">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -788,7 +1098,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       <div class="tl-item reveal">
         <div class="tl-when"><span>01/2025 · 07/2025</span><br><span class="tl-type" data-i18n="lbl.intern">Stage</span></div>
         <div>
-          <h3 data-i18n="tl1.t">Stagiaire ingénieur IoT & data</h3>
+          <h3 data-i18n="tl1.t">Stagiaire ingénieur IoT &amp; data</h3>
           <p class="tl-org">WASCAL · Burkina Faso</p>
           <ul>
             <li data-i18n="tl1.1">Conception d'un système embarqué IoT pour la collecte de données environnementales en temps réel.</li>
@@ -800,7 +1110,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       <div class="tl-item reveal">
         <div class="tl-when"><span>01/2024 · 07/2025</span><br><span class="tl-type" data-i18n="lbl.exp">Expérience</span></div>
         <div>
-          <h3 data-i18n="tl2.t">Data engineering & développement</h3>
+          <h3 data-i18n="tl2.t">Data engineering &amp; développement</h3>
           <p class="tl-org">Ouaga Centre de Compétence · Ouagadougou</p>
           <ul>
             <li data-i18n="tl2.1">Conception de flux de traitement de données : nettoyage, transformation et intégration.</li>
@@ -812,7 +1122,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       <div class="tl-item reveal">
         <div class="tl-when"><span>11/2024</span><br><span class="tl-type" data-i18n="lbl.program">Programme</span></div>
         <div>
-          <h3>AI for Climate & Weather Forecasting</h3>
+          <h3>AI for Climate &amp; Weather Forecasting</h3>
           <p class="tl-org">AIMS · Sénégal</p>
           <ul>
             <li data-i18n="tl3.1">Formation au machine learning appliqué au climat et à la prévision météorologique.</li>
@@ -845,8 +1155,8 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact" class="contact" aria-labelledby="contact-title">
+<!-- ================= CONTACT ================= -->
+<section id="contact" aria-labelledby="contact-title">
   <div class="wrap">
     <div class="contact-box reveal">
       <div>
@@ -890,6 +1200,20 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
 
 </main>
 
+<!-- Visionneuse -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Aperçu agrandi">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Fermer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Précédent">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Suivant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <img class="lb-img" id="lbImg" alt="">
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<!-- Palette de commandes -->
 <div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Recherche rapide">
   <div class="cmdk-panel">
     <div class="cmdk-search">
@@ -913,12 +1237,15 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
 <script>
 (function () {
   var root = document.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 
-  /* Theme */
+  /* ---------- Theme ---------- */
   var themeBtn = document.getElementById('themeBtn');
   var savedTheme = store.get('theme');
   if (savedTheme) root.setAttribute('data-theme', savedTheme);
@@ -930,7 +1257,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     store.set('theme', next);
   });
 
-  /* Mobile menu */
+  /* ---------- Menu mobile ---------- */
   var menuBtn = document.getElementById('menuBtn');
   var navLinks = document.getElementById('navLinks');
   menuBtn.addEventListener('click', function () {
@@ -941,49 +1268,208 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     if (e.target.tagName === 'A') { navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
   });
 
-  /* Header border on scroll */
+  /* ---------- Entete + barre de progression ---------- */
   var header = document.getElementById('top');
-  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+  var progress = document.getElementById('progress');
+  function onScroll() {
+    header.classList.toggle('scrolled', window.scrollY > 8);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, window.scrollY / h) : 0) + ')';
+  }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  /* Active nav link */
+  /* ---------- Lien actif + indicateur glissant ---------- */
   var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var navInd = document.getElementById('navInd');
+  function moveInd() {
+    var a = navLinks.querySelector('a.active');
+    if (!a || window.innerWidth <= 880) { navInd.classList.remove('on'); return; }
+    navInd.classList.add('on');
+    navInd.style.width = a.offsetWidth + 'px';
+    navInd.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+  }
   if ('IntersectionObserver' in window) {
     var secObs = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+        if (en.isIntersecting) {
+          links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+          moveInd();
+        }
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) secObs.observe(s); });
+  }
+  window.addEventListener('resize', moveInd);
 
+  /* ---------- Spot lumineux ---------- */
+  if (!reduce && window.matchMedia('(pointer: fine)').matches) {
+    document.body.classList.add('has-pointer');
+    var rafSpot = 0;
+    window.addEventListener('pointermove', function (e) {
+      if (rafSpot) return;
+      rafSpot = requestAnimationFrame(function () {
+        rafSpot = 0;
+        root.style.setProperty('--mx', e.clientX + 'px');
+        root.style.setProperty('--my', e.clientY + 'px');
+      });
+    }, { passive: true });
   }
 
+  /* ---------- Titre : revelation ligne par ligne ---------- */
+  (function () {
+    var h1 = document.querySelector('.hero h1.split');
+    if (!h1) return;
+    var words = h1.textContent.trim().split(/\s+/);
+    h1.textContent = '';
+    words.forEach(function (w, i) {
+      var ln = document.createElement('span'); ln.className = 'ln';
+      var inner = document.createElement('span'); inner.textContent = w;
+      if (!reduce) {
+        inner.style.transform = 'translateY(102%)';
+        inner.style.transition = 'transform .9s cubic-bezier(.22,.61,.36,1) ' + (i * 90 + 120) + 'ms';
+      }
+      ln.appendChild(inner); h1.appendChild(ln);
+      if (i < words.length - 1) h1.appendChild(document.createTextNode(' '));
+    });
+    requestAnimationFrame(function () {
+      h1.querySelectorAll('.ln > span').forEach(function (s) { s.style.transform = 'none'; });
+    });
+  })();
 
-  /* Reveal: only elements below the fold start hidden; a rect check on scroll reveals them */
-  var pending = [];
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce) {
-    document.querySelectorAll('.reveal').forEach(function (el) {
-      if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add('pending'); pending.push(el); }
+  /* ---------- Apparitions au defilement ----------
+     IntersectionObserver plutot qu'un calcul de rectangles : un element situe
+     au-dessus de la fenetre (arrivee directe sur une ancre) est revele tout de
+     suite, au lieu de rester invisible. */
+  (function () {
+    var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var below = els.filter(function (el) { return el.getBoundingClientRect().top > window.innerHeight; });
+    below.forEach(function (el) { el.classList.add('pending'); });
+    if (!below.length) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting || en.boundingClientRect.top < 0) {
+          en.target.classList.remove('pending');
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    below.forEach(function (el) { io.observe(el); });
+    // Filet de securite : rien ne doit rester cache si l'observateur est pris en defaut.
+    setTimeout(function () {
+      below.forEach(function (el) { el.classList.remove('pending'); });
+    }, 2500);
+  })();
+
+  /* ---------- Compteurs ---------- */
+  (function () {
+    var facts = document.getElementById('facts');
+    if (!facts || reduce || !('IntersectionObserver' in window)) {
+      if (facts) facts.querySelectorAll('.fact').forEach(function (f) { f.classList.add('lit'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      io.disconnect();
+      facts.querySelectorAll('.fact').forEach(function (f, i) {
+        setTimeout(function () { f.classList.add('lit'); }, i * 110);
+      });
+      facts.querySelectorAll('b[data-count]').forEach(function (b, i) {
+        var target = +b.getAttribute('data-count');
+        var suffix = b.getAttribute('data-suffix') || '';
+        var t0 = null, dur = 900 + i * 120;
+        function step(ts) {
+          if (!t0) t0 = ts;
+          var p = Math.min(1, (ts - t0) / dur);
+          var eased = 1 - Math.pow(1 - p, 3);
+          b.textContent = Math.round(target * eased) + (p === 1 ? suffix : '');
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.4 });
+    io.observe(facts);
+  })();
+
+  /* ---------- Boutons magnetiques ---------- */
+  if (!reduce && window.matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('.btn.mag').forEach(function (btn) {
+      btn.addEventListener('pointermove', function (e) {
+        var r = btn.getBoundingClientRect();
+        btn.style.setProperty('--tx', ((e.clientX - r.left - r.width / 2) * 0.14).toFixed(1) + 'px');
+        btn.style.setProperty('--ty', ((e.clientY - r.top - r.height / 2) * 0.22).toFixed(1) + 'px');
+      });
+      btn.addEventListener('pointerleave', function () {
+        btn.style.setProperty('--tx', '0px'); btn.style.setProperty('--ty', '0px');
+      });
     });
   }
-  var ticking = false;
-  function check() {
-    ticking = false;
-    var limit = window.innerHeight * 0.95;
-    pending = pending.filter(function (el) {
-      if (el.hidden || el.getBoundingClientRect().top < limit) { el.classList.remove('pending'); return false; }
-      return true;
+
+  /* ---------- Cartes : inclinaison 3D ---------- */
+  if (!reduce && window.matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('.card.tilt').forEach(function (c) {
+      c.addEventListener('pointermove', function (e) {
+        var r = c.getBoundingClientRect();
+        var rx = ((e.clientY - r.top) / r.height - 0.5) * -4.5;
+        var ry = ((e.clientX - r.left) / r.width - 0.5) * 4.5;
+        c.style.transform = 'perspective(900px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateY(-4px)';
+      });
+      c.addEventListener('pointerleave', function () { c.style.transform = ''; });
     });
   }
-  function queue() { if (!ticking) { ticking = true; requestAnimationFrame(check); } }
-  window.addEventListener('scroll', queue, { passive: true });
-  window.addEventListener('resize', queue);
-  window.addEventListener('hashchange', function () { setTimeout(check, 50); });
-  window.addEventListener('load', check);
-  setTimeout(function () { pending.forEach(function (el) { el.classList.remove('pending'); }); pending = []; }, 4000);
 
-  /* Project filter */
+  /* ---------- Signal capteur (rappel du travail IoT) ---------- */
+  (function () {
+    var cv = document.getElementById('signal');
+    if (!cv || reduce) { if (cv) cv.style.display = 'none'; return; }
+    var ctx = cv.getContext('2d');
+    if (!ctx) return;
+    var W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1), t = 0, running = false, raf = 0;
+    function size() {
+      W = cv.clientWidth; H = cv.clientHeight;
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    function accent() {
+      return getComputedStyle(root).getPropertyValue('--accent').trim() || '#27568F';
+    }
+    function draw() {
+      if (!running) return;
+      ctx.clearRect(0, 0, W, H);
+      var col = accent(), mid = H / 2;
+      ctx.lineWidth = 1.6; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      for (var k = 0; k < 2; k++) {
+        ctx.beginPath();
+        ctx.globalAlpha = k === 0 ? 0.85 : 0.22;
+        for (var x = 0; x <= W; x += 4) {
+          var p = x / W;
+          var y = mid
+            + Math.sin((p * 7.5) + t * 0.9 + k * 1.6) * (H * 0.2)
+            + Math.sin((p * 19) + t * 1.7 + k) * (H * 0.09)
+            + Math.sin((p * 3.1) - t * 0.5) * (H * 0.07);
+          x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle = col; ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      t += 0.016;
+      raf = requestAnimationFrame(draw);
+    }
+    size();
+    window.addEventListener('resize', size);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        running = en[0].isIntersecting;
+        if (running) { raf = requestAnimationFrame(draw); } else { cancelAnimationFrame(raf); }
+      }, { threshold: 0 }).observe(cv);
+    } else { running = true; draw(); }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { cancelAnimationFrame(raf); }
+      else if (running) { raf = requestAnimationFrame(draw); }
+    });
+  })();
+
+  /* ---------- Filtre de projets ---------- */
   var filters = document.querySelectorAll('.filter');
   var cards = document.querySelectorAll('#projectGrid .card');
   filters.forEach(function (btn) {
@@ -1000,47 +1486,65 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  /* i18n */
+  /* ================= i18n ================= */
   var EN = {
     'skip': 'Skip to content',
     'nav.expertise': 'Expertise', 'nav.projects': 'Projects', 'nav.stack': 'Stack', 'nav.journey': 'Journey', 'nav.contact': 'Contact',
     'hero.status': 'Available · Full-time or freelance',
     'hero.hello': 'Thanks for stopping by.',
-    'hero.role': '<em>Full Stack</em> software engineer, from backend to mobile, from data to sensors.',
-    'hero.lede': 'I build complete, maintainable applications: Java / Spring Boot and Django APIs, Angular and Flutter interfaces, asynchronous processing with RabbitMQ, data pipelines and IoT systems. My goal is simple: ship software that holds up in production and serves the business.',
+    'hero.r1': 'Software engineer', 'hero.badge': 'of experience',
+    'hero.r2': 'Full Stack · Java and Spring Boot · Angular · Flutter · Python and Django · Data and IoT',
+    'hero.lede': 'Two years building complete, maintainable applications: Java / Spring Boot and Django APIs, Angular and Flutter interfaces, asynchronous processing with RabbitMQ, data pipelines and IoT systems. My goal is simple: ship software that holds up in production and serves the business.',
     'hero.cta1': 'See my projects', 'hero.cta2': 'Download my CV',
-    'facts.1': 'domains covered: web, mobile, data, IoT', 'facts.2': 'public projects on GitHub',
-    'facts.3': 'roles in research and engineering organisations', 'facts.4': 'working languages',
+    'facts.1': 'years of professional experience', 'facts.2': 'public repositories on GitHub',
+    'facts.3': 'domains: web, mobile, data, IoT', 'facts.4': 'working languages',
     'exp.kicker': 'What I bring', 'exp.title': 'An end-to-end view, from the database to the screen.',
     'exp.intro': "I don't stop at one layer. I understand how data flows, where the bottlenecks are, and how to split a system so it keeps scaling.",
-    'p1.t': 'Backend & architecture',
+    'p1.t': 'Backend &amp; architecture',
     'p1.d': 'REST APIs with clear layers (controllers, services, DTOs, mappers, repositories), security with Spring Security and BCrypt, asynchronous messaging with RabbitMQ, containerised services with Docker.',
-    'p2.t': 'Web & mobile interfaces',
+    'p2.t': 'Web &amp; mobile interfaces',
     'p2.d': 'Angular applications structured into components, services and routes, using signals for state. Cross-platform Flutter apps connected to Spring Boot, Django or Firebase backends.',
-    'p3.t': 'Data, ML & IoT',
+    'p3.t': 'Data, ML &amp; IoT',
     'p3.d': 'Python pipelines from extraction to automated reports, scikit-learn models, Power BI dashboards, geospatial data with Google Earth Engine, high-performance computing on Linux and ESP32 sensors.',
-    'proj.kicker': 'Selected work', 'proj.title': 'Real problems, documented solutions.',
-    'proj.intro': 'Each project shows the context, what I built and the architecture I chose. Source code is public on GitHub.',
+    'c0.tag': 'Professional project', 'c0.t': 'COSIS · micro-banking platform',
+    'c0.s': 'Nine Spring Boot services behind a single gateway, centralised identity, and loan disbursement orchestrated as a saga rather than a distributed transaction.',
+    'c0.p': 'In a banking monolith every change is risky: touching the lending module can take authentication down, and a ledger outage blocks the whole platform.',
+    'c0.b': 'A Spring Cloud Gateway (WebFlux) as the single entry point, and an <code>iam-service</code> that issues an RS256 JWT and publishes its JWKS \u2014 every other service verifies the token with the public key, without a network call. Around it: Eureka for discovery, a Config Server, Zipkin for tracing, and one PostgreSQL database with Flyway migrations per service. Loan disbursement runs as a saga over RabbitMQ, with compensation if the ledger rejects the entry. The back office is built in Angular.',
+    'c0.n1s': 'Routing and token validation, centralised CORS',
+    'c0.n2s': 'Authentication, RBAC, audit trail · RS256 JWT and JWKS',
+    'c0.n3': 'Business services', 'c0.n3s': 'Reference data, clients and KYC, lending',
+    'c0.n4s': 'RabbitMQ topic exchange, dead-letter queue for failures',
+    'c0.priv': 'Private repository · detailed walkthrough on request',
+    'c0.cap.t': 'Nine services, one front door.',
+    'c0.cap.d': 'The frontend only talks to the gateway, and identity is issued in exactly one place.',
+    'c0.cap2.t': 'A failure does not spread.',
+    'c0.cap2.d': 'If the ledger rejects the entry, the loan compensates instead of leaving the data inconsistent.',
+    'lbl.req': 'Path of a request',
+    'proj.kicker': 'Selected work', 'proj.title': 'Real problems, interfaces that run.',
+    'proj.intro': 'Each project shows the context, what I built, the architecture I chose and a look at the interface. Click an image to enlarge it. Source code is public on GitHub.',
     'lbl.problem': 'Problem', 'lbl.built': 'What I built', 'lbl.code': 'View the code', 'lbl.arch': 'Architecture',
-    'lbl.pipeline': 'Pipeline', 'lbl.flowmsg': 'Message flow',
+    'lbl.pipeline': 'Pipeline', 'lbl.flowmsg': 'Message flow', 'lbl.zoom': 'Enlarge',
     'c1.tag': "Master's project", 'c1.t': 'Smart irrigation to stop water waste',
     'c1.s': 'A complete system that measures soil moisture and controls irrigation remotely, so fields are watered only when needed.',
     'c1.p': 'Fixed-schedule irrigation wastes water and ignores the actual state of the soil.',
     'c1.b': 'The ESP32 hardware and its C++ firmware, real-time sync through Firebase, and a Flutter app with a dashboard, moisture charts, water-volume tracking, a field map and valve control.',
     'c1.n1': 'Sensors + ESP32', 'c1.n1s': 'Soil moisture, flow, valve control', 'c1.n2s': 'Real-time database and authentication',
     'c1.n3': 'Flutter app', 'c1.n3s': 'Dashboard, charts, map, control',
+    'c1.cap.t': 'The mobile control app.', 'c1.cap.d': 'Readings travel from the ESP32 to Firebase, and the app updates without a reload.',
     'c2.tag': 'Data engineering', 'c2.t': 'Automated ERP pipeline, from database to decision',
     'c2.s': 'A six-step pipeline that turns raw ERP data into a decision-ready PDF report, with zero manual work.',
     'c2.p': 'Sales, finance and logistics teams spend time extracting and consolidating data instead of using it.',
     'c2.b': 'An 8-table MySQL relational model, extraction and analysis with Pandas, three scikit-learn models (regression sales forecasting with R² above 0.85, K-Means customer segmentation, Isolation Forest anomaly detection), then 10 charts and a PDF report generated automatically.',
-    'c2.n1': 'MySQL · 8 tables', 'c2.n1s': 'Sales, finance, inventory', 'c2.n2': 'Extraction & analysis',
+    'c2.n1': 'MySQL · 8 tables', 'c2.n1s': 'Sales, finance, inventory', 'c2.n2': 'Extraction &amp; analysis',
     'c2.n3': 'Machine learning', 'c2.n3s': 'Regression, K-Means, Isolation Forest', 'c2.n4': 'PDF report + CSV', 'c2.n4s': 'Generated on every run',
+    'c2.cap.t': 'The pipeline reports on itself.', 'c2.cap.d': 'Every run publishes its metrics, which makes the result verifiable rather than magical.',
     'c3.tag': 'Asynchronous architecture', 'c3.t': 'Message-queue notifications with RabbitMQ',
     'c3.s': 'User sign-up responds instantly while the welcome e-mail is processed in the background.',
     'c3.p': 'Sending e-mail synchronously slows the API down and breaks sign-up whenever the SMTP server is unavailable.',
     'c3.b': 'A Spring Boot producer that publishes an event on sign-up, a RabbitMQ exchange and queue, and a dedicated consumer that sends the e-mails. PostgreSQL and RabbitMQ run in Docker Compose.',
     'c3.n1': 'Sign-up API', 'c3.n1s': 'Saves the user, publishes the event', 'c3.n2': 'RabbitMQ exchange + queue',
     'c3.n2s': 'Message routing and storage', 'c3.n3': 'E-mail consumer', 'c3.n3s': 'Decoupled, resilient delivery',
+    'c3.cap.t': 'Decoupling is measurable.', 'c3.cap.d': 'Sign-up latency no longer depends on the mail server.',
     'more.t': 'More work', 'f.all': 'All',
     'g1.t': 'School management platform', 'g1.d': 'Seven Django modules: accounts, academics, attendance, timetables, fees, library and communication. Ready for deployment.',
     'g2.t': 'Full stack mobile authentication', 'g2.d': 'Flutter sign-up and login connected to a Spring Boot API, BCrypt-hashed passwords and business error handling. JWT and OAuth2 are on the roadmap.',
@@ -1049,11 +1553,17 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     'g5.t': 'Support tickets with e-mail confirmation', 'g5.d': 'REST API that validates and stores a ticket, then automatically e-mails a confirmation to the customer through Spring Mail.',
     'g6.t': 'Employee management for HR', 'g6.d': 'Web app that lets HR add, edit and browse employees and departments, with server-side form validation.',
     'now.kicker': 'Right now', 'now.title': "What I'm working on.",
-    'now.intro': "I keep levelling up on distributed architectures, through projects shaped like real production needs.",
-    'now1.k': 'Microservices', 'now1.t': 'Microfinance platform', 'now1.d': 'Spring Boot microservices communicating over RabbitMQ, an Angular interface and a containerised Docker deployment.',
-    'now2.k': 'Design', 'now2.t': 'Ride and delivery platform', 'now2.d': 'Matching customers with couriers, with price bids, real-time tracking and Mobile Money payments. Specification and data model written.',
+    'now.intro': 'I keep levelling up on distributed architectures, through projects shaped like real production needs.',
+    'now1.k': 'API · Spring Boot 4', 'now1.t': 'XVibe · platform API',
+    'now1.d': 'Thirteen endpoints documented with OpenAPI, JWT authentication with refresh tokens, MongoDB Atlas persistence, and a release pipeline automated with GitHub Actions and Docker.',
+    'now2.k': 'Applied AI', 'now2.t': 'Skulvi CV · CV analysis and ranking',
+    'now2.d': 'A language model reads the CV, but the score is computed in Java: deterministic, replayable, and every skill it keeps must be backed by a quote that really appears in the CV.',
+    'now3.k': 'Shipping to production', 'now3.t': 'From repository to a running container',
+    'now3.d': 'Multi-stage images, Docker Compose with health checks, GitHub Actions workflows, deployment on an OVH server, and levelling up on Kubernetes with Helm and Kustomize.',
+    'now4.k': 'Design', 'now4.t': 'Ride and delivery platform',
+    'now4.d': 'Matching customers with couriers, with price bids, real-time tracking and Mobile Money payments. Specification and data model written.',
     'stack.kicker': 'Tech stack', 'stack.title': 'The tools I use every day.',
-    'st.async': 'asynchronous', 'st.data': 'Data & databases', 'st.infra': 'Infra & tools',
+    'st.async': 'asynchronous', 'st.data': 'Data &amp; databases', 'st.infra': 'Infra &amp; tools',
     'tl.kicker': 'Journey', 'tl.title': 'Experience and education.',
     'tl.intro': 'A science background that gave me rigour, followed by a hands-on specialisation in computer science.',
     'lbl.dev': 'Development', 'lbl.intern': 'Internship', 'lbl.exp': 'Experience', 'lbl.program': 'Programme', 'lbl.edu': 'Education',
@@ -1061,11 +1571,11 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     'tl0.1': 'Designing secure Spring Boot APIs and asynchronous architectures with RabbitMQ and Docker.',
     'tl0.2': 'Building Angular frontends and Flutter mobile apps connected to those APIs.',
     'tl0.3': 'Documenting every project so a team can pick it up easily.',
-    'tl1.t': 'IoT & data engineering intern',
+    'tl1.t': 'IoT &amp; data engineering intern',
     'tl1.1': 'Designed an IoT embedded system for real-time environmental data collection.',
     'tl1.2': 'Built the Flutter mobile monitoring app.',
     'tl1.3': 'Python scripts for cleaning and analysing climate data, SQL storage and dashboards.',
-    'tl2.t': 'Data engineering & development',
+    'tl2.t': 'Data engineering &amp; development',
     'tl2.1': 'Designed data processing workflows: cleaning, transformation and integration.',
     'tl2.2': 'Power BI dashboards and KPI monitoring, advanced SQL queries.',
     'tl2.3': 'Django web and Flutter mobile development, geospatial processing with Google Earth Engine and HPC on Linux.',
@@ -1074,7 +1584,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     'tl4.t': "Master's in Computer Science",
     'tl4.1': 'Thesis on embedded systems, applied to smart irrigation.',
     'tl4.2': 'Team web projects and modelling of climate variables: temperature, rainfall, heatwaves.',
-    'tl5.t': 'Bachelor in Physics & Chemistry',
+    'tl5.t': 'Bachelor in Physics &amp; Chemistry',
     'tl5.1': 'A solid scientific foundation in modelling, measurement and quantitative reasoning.',
     'ct.kicker': 'Contact', 'ct.title': "Let's build something solid.",
     'ct.d': "I'm open to a full-time role or freelance work in Java backend, Angular full stack or Flutter mobile development. I reply within 24 hours.",
@@ -1110,58 +1620,68 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     langHooks.forEach(function (fn) { fn(lang); });
   }
 
+  /* ---------- Roles qui defilent ---------- */
+  (function () {
+    var box = document.getElementById('roto');
+    if (!box) return;
+    var words = ['Full Stack', 'Java / Spring Boot', 'Angular', 'Flutter', 'Data & IoT'];
+    var i = 0;
+    box.textContent = words[0];
+    if (reduce) return;
+    setInterval(function () {
+      box.classList.add('swap');
+      setTimeout(function () {
+        i = (i + 1) % words.length;
+        box.textContent = words[i];
+        box.classList.remove('swap');
+      }, 320);
+    }, 2800);
+  })();
 
-  /* ---------- Tech icons ---------- */
-  var DV = 'https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/';
+  /* ================= Icones techno ================= */
   var SI = 'https://cdn.jsdelivr.net/npm/simple-icons@16.32.0/icons/';
-  var PBI = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='3' y='12' width='5' height='10' rx='1.2' fill='%23E8B200'/%3E%3Crect x='9.5' y='7' width='5' height='15' rx='1.2' fill='%23F2C811'/%3E%3Crect x='16' y='2' width='5' height='20' rx='1.2' fill='%23FFD84D'/%3E%3C/svg%3E";
   var I = {
-    java: { d: 'java/java-original' }, spring: { d: 'spring/spring-original' }, django: { d: 'django/django-plain', dk: 1 },
-    drf: { d: 'djangorest/djangorest-original', dk: 1 }, python: { d: 'python/python-original' }, flutter: { d: 'flutter/flutter-original' },
-    dart: { d: 'dart/dart-original' }, angular: { d: 'angular/angular-original' }, ts: { d: 'typescript/typescript-original' },
-    js: { d: 'javascript/javascript-original' }, pg: { d: 'postgresql/postgresql-original' }, mysql: { d: 'mysql/mysql-original', dk: 1 },
-    docker: { d: 'docker/docker-original' }, rabbit: { d: 'rabbitmq/rabbitmq-original' }, firebase: { d: 'firebase/firebase-original' },
-    html: { d: 'html5/html5-original' }, css: { d: 'css3/css3-original' }, bootstrap: { d: 'bootstrap/bootstrap-original' },
-    pandas: { d: 'pandas/pandas-original', dk: 1 }, numpy: { d: 'numpy/numpy-original' }, sklearn: { d: 'scikitlearn/scikitlearn-original' },
-    mpl: { d: 'matplotlib/matplotlib-original' }, arduino: { d: 'arduino/arduino-original' }, cpp: { d: 'cplusplus/cplusplus-original' },
-    git: { d: 'git/git-original' }, github: { d: 'github/github-original', dk: 1 }, linux: { d: 'linux/linux-original' },
-    maven: { d: 'maven/maven-original' }, intellij: { d: 'intellij/intellij-original' }, vscode: { d: 'vscode/vscode-original' },
-    postman: { d: 'postman/postman-original' }, redis: { d: 'redis/redis-original' }, hibernate: { d: 'hibernate/hibernate-original', dk: 1 },
-    sqlite: { d: 'sqlite/sqlite-original' },
-    esp32: { s: 'espressif', c: '#E7352C' }, gee: { s: 'googleearthengine', c: '#4285F4' }, springsec: { s: 'springsecurity', c: '#6DB33F' },
-    powerbi: { u: PBI }, api: { s: 'openapiinitiative', c: '#6BA539' }
+    java: ['openjdk', '#F7941E'], spring: ['spring', '#6DB33F'], springsec: ['springsecurity', '#6DB33F'],
+    django: ['django', '#092E20'], drf: ['django', '#092E20'], python: ['python', '#3776AB'],
+    flutter: ['flutter', '#02569B'], dart: ['dart', '#0175C2'], angular: ['angular', '#DD0031'],
+    ts: ['typescript', '#3178C6'], js: ['javascript', '#F7DF1E'], pg: ['postgresql', '#4169E1'],
+    mysql: ['mysql', '#4479A1'], docker: ['docker', '#2496ED'], rabbit: ['rabbitmq', '#FF6600'],
+    firebase: ['firebase', '#DD2C00'], html: ['html5', '#E34F26'], css: ['css', '#1572B6'],
+    bootstrap: ['bootstrap', '#7952B3'], pandas: ['pandas', '#150458'], numpy: ['numpy', '#013243'],
+    sklearn: ['scikitlearn', '#F7931E'], mpl: ['python', '#3776AB'], arduino: ['arduino', '#00979D'],
+    cpp: ['cplusplus', '#00599C'], git: ['git', '#F05032'], github: ['github', '#181717'],
+    linux: ['linux', '#FCC624'], maven: ['apachemaven', '#C71A36'], intellij: ['intellijidea', '#000000'],
+    vscode: ['vscodium', '#2F80ED'], postman: ['postman', '#FF6C37'], redis: ['redis', '#FF4438'],
+    hibernate: ['hibernate', '#59666C'], esp32: ['espressif', '#E7352C'], gee: ['googleearthengine', '#4285F4'],
+    powerbi: ['powerbi', '#F2C811'], api: ['openapiinitiative', '#6BA539'], lombok: ['lombok', '#BF2C24'],
+    seaborn: ['python', '#3776AB'], reportlab: ['adobeacrobatreader', '#EC1C24']
   };
   var MAP = {
-    'java': ['java'], 'java 17': ['java'], 'spring boot': ['spring'], 'spring boot 3': ['spring'], 'spring security': ['springsec'],
-    'spring data jpa': ['spring'], 'spring mail': ['spring'], 'jpa': ['hibernate'], 'rabbitmq': ['rabbit'], 'django': ['django'],
-    'django rest': ['drf'], 'channels': ['django'], 'postgresql': ['pg'], 'postgis': ['pg'], 'mysql': ['mysql'], 'redis': ['redis'],
-    'docker': ['docker'], 'docker compose': ['docker'], 'angular': ['angular'], 'typescript': ['ts'], 'flutter': ['flutter'], 'dart': ['dart'],
-    'firebase': ['firebase'], 'html / css': ['html', 'css'], 'python': ['python'], 'pandas': ['pandas'], 'scikit-learn': ['sklearn'],
-    'matplotlib': ['mpl'], 'power bi': ['powerbi'], 'earth engine': ['gee'], 'google earth engine': ['gee'], 'esp32': ['esp32'],
-    'hpc': ['linux'], 'api rest': ['api'], 'c++': ['cpp'], 'bootstrap': ['bootstrap'], 'maven': ['maven'],
-    /* stack list */
-    'java / spring boot': ['java', 'spring'], 'python / django': ['python', 'django'], 'html / css / js': ['html', 'css', 'js'],
-    'postgresql / mysql': ['pg', 'mysql'], 'pandas / numpy': ['pandas', 'numpy'], 'docker / compose': ['docker'],
-    'git / github': ['git', 'github'], 'linux / hpc': ['linux'], 'esp32 / arduino': ['esp32', 'arduino'],
+    'java': ['java'], 'java 17': ['java'], 'spring boot': ['spring'], 'spring boot 3': ['spring'],
+    'spring security': ['springsec'], 'spring data jpa': ['spring'], 'spring mail': ['spring'],
+    'jpa': ['hibernate'], 'lombok': ['lombok'], 'rabbitmq': ['rabbit'], 'django': ['django'],
+    'django rest': ['drf'], 'channels': ['django'], 'postgresql': ['pg'], 'postgis': ['pg'],
+    'mysql': ['mysql'], 'redis': ['redis'], 'docker': ['docker'], 'docker compose': ['docker'],
+    'angular': ['angular'], 'typescript': ['ts'], 'flutter': ['flutter'], 'dart': ['dart'],
+    'firebase': ['firebase'], 'html / css': ['html', 'css'], 'python': ['python'], 'pandas': ['pandas'],
+    'scikit-learn': ['sklearn'], 'matplotlib': ['mpl'], 'reportlab': ['reportlab'], 'power bi': ['powerbi'],
+    'earth engine': ['gee'], 'google earth engine': ['gee'], 'esp32': ['esp32'], 'hpc': ['linux'],
+    'api rest': ['api'], 'sql': ['pg'], 'c++': ['cpp'], 'bcrypt': ['springsec'], 'bootstrap': ['bootstrap'],
+    'maven': ['maven'],
+    'java / spring boot': ['java', 'spring'], 'python / django': ['python', 'django'],
+    'html / css / js': ['html', 'css', 'js'], 'postgresql / mysql': ['pg', 'mysql'],
+    'pandas / numpy': ['pandas', 'numpy'], 'docker / compose': ['docker'], 'git / github': ['git', 'github'],
+    'linux / hpc': ['linux'], 'esp32 / arduino': ['esp32', 'arduino'],
     'intellij · vs code · postman': ['intellij', 'vscode', 'postman'],
-    /* card headers */
     'flutter × spring': ['flutter', 'spring'], 'angular × spring': ['angular', 'spring']
   };
   function iconEl(key) {
     var d = I[key]; if (!d) return null;
-    var el;
-    if (d.s) {
-      el = document.createElement('span');
-      el.className = 'ti ti-m';
-      el.style.setProperty('--c', d.c);
-      el.style.setProperty('--u', 'url("' + SI + d.s + '.svg")');
-    } else {
-      el = document.createElement('img');
-      el.className = 'ti' + (d.dk ? ' dk' : '');
-      el.src = d.u || (DV + d.d + '.svg');
-      el.width = 16; el.height = 16; el.loading = 'lazy'; el.decoding = 'async';
-    }
-    el.setAttribute('alt', ''); el.setAttribute('aria-hidden', 'true');
+    var el = document.createElement('span');
+    el.className = 'ti';
+    el.style.setProperty('--u', 'url("' + SI + d[0] + '.svg")');
+    el.style.setProperty('--c', d[1]);
+    el.setAttribute('aria-hidden', 'true');
     return el;
   }
   function keyOf(s) { return s.replace(/\s+/g, ' ').trim().toLowerCase(); }
@@ -1178,14 +1698,34 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     wrap.appendChild(icons); wrap.appendChild(document.createTextNode(tn.textContent.trim()));
     li.replaceChild(wrap, tn);
   });
-  document.querySelectorAll('.card-top > span:first-child').forEach(function (sp) {
+  document.querySelectorAll('.card-top .lbl').forEach(function (sp) {
     var keys = MAP[keyOf(sp.textContent)]; if (!keys) return;
     var icons = document.createElement('span'); icons.className = 'tis';
     keys.forEach(function (k) { var el = iconEl(k); if (el) icons.appendChild(el); });
-    sp.classList.add('lbl'); sp.insertBefore(icons, sp.firstChild);
+    sp.insertBefore(icons, sp.firstChild);
   });
 
-  /* ---------- Toasts ---------- */
+  /* ---------- Bandeau techno ---------- */
+  (function () {
+    var track = document.getElementById('ribbon');
+    if (!track) return;
+    var list = [['java', 'Java'], ['spring', 'Spring Boot'], ['angular', 'Angular'], ['ts', 'TypeScript'],
+      ['flutter', 'Flutter'], ['dart', 'Dart'], ['python', 'Python'], ['django', 'Django'],
+      ['rabbit', 'RabbitMQ'], ['docker', 'Docker'], ['pg', 'PostgreSQL'], ['mysql', 'MySQL'],
+      ['firebase', 'Firebase'], ['pandas', 'Pandas'], ['sklearn', 'scikit-learn'], ['powerbi', 'Power BI'],
+      ['esp32', 'ESP32'], ['cpp', 'C++'], ['linux', 'Linux'], ['git', 'Git']];
+    var html = '';
+    for (var pass = 0; pass < 2; pass++) {
+      list.forEach(function (it) {
+        var d = I[it[0]];
+        html += '<span class="ribbon-item"><span class="ti" style="--u:url(&quot;' + SI + d[0] +
+          '.svg&quot;);--c:' + d[1] + '" aria-hidden="true"></span>' + esc(it[1]) + '</span>';
+      });
+    }
+    track.innerHTML = html;
+  })();
+
+  /* ---------- Notifications ---------- */
   var toastWrap = document.getElementById('toasts');
   function toast(msg) {
     var el = document.createElement('div');
@@ -1196,7 +1736,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     setTimeout(function () { el.classList.add('out'); setTimeout(function () { el.remove(); }, 220); }, 2600);
   }
 
-  /* ---------- Greeting + Abidjan clock ---------- */
+  /* ---------- Salutation + heure d'Abidjan ---------- */
   var greetEl = document.getElementById('greet');
   var clockEl = document.getElementById('clock');
   function renderHuman() {
@@ -1212,8 +1752,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   setInterval(renderHuman, 30000);
   langHooks.push(renderHuman);
 
-  /* ---------- Case studies: animated flow ---------- */
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* ---------- Flux animes ---------- */
   document.querySelectorAll('.case').forEach(function (cs) {
     var steps = Array.prototype.slice.call(cs.querySelectorAll('.flow > .node, .flow > .edge'));
     var nodesEls = cs.querySelectorAll('.flow > .node');
@@ -1232,20 +1771,63 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
         timer = setTimeout(next, s.classList.contains('edge') ? 420 : 650);
       })();
     }
-    cs.querySelector('.play-flow').addEventListener('click', play);
+    var playBtn = cs.querySelector('.play-flow');
+    if (playBtn) playBtn.addEventListener('click', play);
     nodesEls.forEach(function (n) {
       n.addEventListener('mouseenter', function () { clearTimeout(timer); clear(); n.classList.add('lit'); });
       n.addEventListener('mouseleave', function () { n.classList.remove('lit'); });
     });
-    if (!reduceMotion && 'IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (en) {
-        if (en[0].isIntersecting) { io.disconnect(); setTimeout(play, 350); }
-      }, { threshold: 0.55 });
-      io.observe(cs.querySelector('.case-visual'));
+    if (!reduce && 'IntersectionObserver' in window) {
+      var fl = cs.querySelector('.flow');
+      if (fl) {
+        var io = new IntersectionObserver(function (en) {
+          if (en[0].isIntersecting) { io.disconnect(); setTimeout(play, 350); }
+        }, { threshold: 0.5 });
+        io.observe(fl);
+      }
     }
   });
 
-  /* ---------- Copy e-mail ---------- */
+  /* ================= Visionneuse ================= */
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'),
+      lbCap = document.getElementById('lbCap'), lbCount = document.getElementById('lbCount');
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  var lbIdx = 0, lbPrevFocus = null;
+  function lbShow(i) {
+    lbIdx = (i + shots.length) % shots.length;
+    var s = shots[lbIdx];
+    var img = s.querySelector('img');
+    lbImg.src = s.getAttribute('data-full') || img.src;
+    lbImg.alt = img.alt;
+    lbCap.innerHTML = '<b>' + esc(s.getAttribute('data-title') || '') + '</b>' + esc(s.getAttribute('data-cap') || '');
+    lbCount.textContent = (lbIdx + 1) + ' / ' + shots.length;
+  }
+  function lbOpen(i) {
+    if (!shots.length) return;
+    lbPrevFocus = document.activeElement;
+    lbShow(i);
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function lbClose() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    lbImg.removeAttribute('src');
+    if (lbPrevFocus && lbPrevFocus.focus) lbPrevFocus.focus({ preventScroll: true });
+  }
+  shots.forEach(function (s, i) {
+    s.addEventListener('click', function () { lbOpen(i); });
+    s.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lbOpen(i); }
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click', lbClose);
+  document.getElementById('lbPrev').addEventListener('click', function () { lbShow(lbIdx - 1); });
+  document.getElementById('lbNext').addEventListener('click', function () { lbShow(lbIdx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target === lbImg) lbClose(); });
+
+  /* ---------- Copier l'e-mail ---------- */
   var EMAIL = 'savadogoibrahim0915@gmail.com';
   function copyEmail() {
     if (navigator.clipboard && window.isSecureContext) {
@@ -1261,7 +1843,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     copyEmail().then(function (ok) { if (!ok) window.location.href = 'mailto:' + EMAIL; });
   });
 
-  /* ---------- Contact form (mailto) ---------- */
+  /* ---------- Formulaire de contact ---------- */
   var form = document.getElementById('msgForm');
   var fName = document.getElementById('fName'), fSubject = document.getElementById('fSubject'), fMsg = document.getElementById('fMsg');
   var opts = form.querySelectorAll('.opt');
@@ -1278,11 +1860,11 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     var subject = '[' + type + '] ' + (subj || tr('Contact depuis le portfolio', 'Contact from portfolio')) + ' · ' + name;
     var body = msg + '\n\n' + name;
     window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    toast(tr('Votre messagerie s\u2019ouvre, merci !', 'Opening your e-mail app, thank you!'));
+    toast(tr('Votre messagerie s’ouvre, merci !', 'Opening your e-mail app, thank you!'));
   });
   form.addEventListener('input', function (e) { if (e.target.parentNode) e.target.parentNode.classList.remove('err'); });
 
-  /* ---------- GitHub dashboard ---------- */
+  /* ================= Tableau de bord GitHub ================= */
   var GH_USER = 'ibrahimsava';
   var COLORS = { Java: '#b07219', Python: '#3572A5', Dart: '#00B4AB', HTML: '#e34c26', 'C++': '#f34b7d', TypeScript: '#3178c6', JavaScript: '#f1e05a', CSS: '#663399', C: '#555555', Kotlin: '#A97BFF' };
   var feedEl = document.getElementById('feed');
@@ -1292,18 +1874,17 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     var d = daysAgo(iso);
     try {
       var rtf = new Intl.RelativeTimeFormat(L(), { numeric: 'auto' });
-      if (d < 1) { var h = Math.floor((Date.now() - new Date(iso).getTime()) / 3600000); return h < 1 ? tr('à l\u2019instant', 'just now') : rtf.format(-h, 'hour'); }
+      if (d < 1) { var h = Math.floor((Date.now() - new Date(iso).getTime()) / 3600000); return h < 1 ? tr('à l’instant', 'just now') : rtf.format(-h, 'hour'); }
       if (d < 30) return rtf.format(-d, 'day');
       if (d < 365) return rtf.format(-Math.floor(d / 30), 'month');
       return rtf.format(-Math.floor(d / 365), 'year');
     } catch (e) { return d + (L() === 'en' ? 'd' : ' j'); }
   }
-  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
   function renderDash() {
     var upd = document.getElementById('dashUpdated');
     if (!dashData) return;
     if (dashData.error) {
-      feedEl.innerHTML = '<p class="dash-empty">' + tr('Impossible de charger l\u2019activité pour le moment.', 'Activity could not be loaded right now.') +
+      feedEl.innerHTML = '<p class="dash-empty">' + tr('Impossible de charger l’activité pour le moment.', 'Activity could not be loaded right now.') +
         ' <a href="https://github.com/' + GH_USER + '" target="_blank" rel="noopener">' + tr('Voir sur GitHub', 'View on GitHub') + ' ↗</a></p>';
       upd.textContent = '';
       return;
@@ -1369,7 +1950,7 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   window.addEventListener('load', function () { setTimeout(startDash, 1500); });
   langHooks.push(renderDash);
 
-  /* ---------- Command palette ---------- */
+  /* ================= Palette de commandes ================= */
   var ICONS = {
     nav: '<path d="M5 12h14M13 6l6 6-6 6"/>',
     proj: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/>',
@@ -1378,7 +1959,8 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
     dl: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
     theme: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
     lang: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
-    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'
+    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+    img: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-5 5-2-2-6 6"/>'
   };
   var cmdk = document.getElementById('cmdk');
   var cmdkInput = document.getElementById('cmdkInput');
@@ -1387,12 +1969,14 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   var isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
   if (isMac) document.getElementById('kbdHint').textContent = '⌘K';
   var items = [], sel = 0, lastFocus = null;
-  function goTo(el) { if (el) el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); }
+  function goTo(el) { if (el) el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
   function buildItems() {
     var list = [];
-    var G1 = tr('Navigation', 'Navigation'), G2 = tr('Projets', 'Projects'), G3 = tr('Actions', 'Actions');
+    var G1 = tr('Navigation', 'Navigation'), G2 = tr('Projets', 'Projects'),
+        G3 = tr('Aperçus', 'Previews'), G4 = tr('Actions', 'Actions');
     [['#expertise', tr('Expertise', 'Expertise')], ['#projets', tr('Projets', 'Projects')],
-     ['#now-title', tr('En ce moment', 'Right now')], ['#stack', 'Stack'], ['#parcours', tr('Parcours', 'Journey')], ['#contact', 'Contact']]
+     ['#now-title', tr('En ce moment', 'Right now')], ['#stack', 'Stack'],
+     ['#parcours', tr('Parcours', 'Journey')], ['#contact', 'Contact']]
       .forEach(function (s) {
         list.push({ g: G1, icon: 'nav', label: s[1], run: function () { var el = document.querySelector(s[0]); goTo(s[0] === '#now-title' ? el.closest('section') : el); } });
       });
@@ -1404,17 +1988,21 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
       list.push({ g: G2, icon: 'ext', label: c.querySelector('h4').textContent, hint: 'GitHub',
         kw: c.querySelector('.chips').textContent, run: function () { window.open(c.href, '_blank', 'noopener'); } });
     });
-    list.push({ g: G3, icon: 'copy', label: tr('Copier mon adresse e-mail', 'Copy my e-mail address'), kw: 'mail email contact', run: function () { copyEmail().then(function (ok) { if (!ok) window.location.href = 'mailto:' + EMAIL; }); } });
-    list.push({ g: G3, icon: 'mail', label: tr('M\u2019écrire un message', 'Write me a message'), kw: 'contact form formulaire', run: function () { goTo(form); setTimeout(function () { fName.focus({ preventScroll: true }); }, 450); } });
-    list.push({ g: G3, icon: 'dl', label: tr('Télécharger mon CV', 'Download my CV'), kw: 'cv resume pdf', run: function () { var a = document.createElement('a'); a.href = 'CV.pdf'; a.download = ''; document.body.appendChild(a); a.click(); a.remove(); toast(tr('Téléchargement du CV…', 'Downloading CV…')); } });
-    list.push({ g: G3, icon: 'theme', label: tr('Changer de thème', 'Toggle theme'), kw: 'dark light sombre clair', run: function () { themeBtn.click(); } });
-    list.push({ g: G3, icon: 'lang', label: tr('Switch to English', 'Passer en français'), kw: 'langue language', run: function () { langBtn.click(); } });
-    list.push({ g: G3, icon: 'ext', label: tr('Ouvrir mon GitHub', 'Open my GitHub'), hint: 'github.com', run: function () { window.open('https://github.com/' + GH_USER, '_blank', 'noopener'); } });
-    list.push({ g: G3, icon: 'ext', label: tr('Ouvrir mon LinkedIn', 'Open my LinkedIn'), hint: 'linkedin.com', run: function () { window.open('https://www.linkedin.com/in/ibrahim-savadogo-70063128a', '_blank', 'noopener'); } });
+    shots.forEach(function (s, i) {
+      list.push({ g: G3, icon: 'img', label: s.getAttribute('data-title') || '', hint: tr('agrandir', 'enlarge'),
+        kw: s.getAttribute('data-cap') || '', run: function () { lbOpen(i); } });
+    });
+    list.push({ g: G4, icon: 'copy', label: tr('Copier mon adresse e-mail', 'Copy my e-mail address'), kw: 'mail email contact', run: function () { copyEmail().then(function (ok) { if (!ok) window.location.href = 'mailto:' + EMAIL; }); } });
+    list.push({ g: G4, icon: 'mail', label: tr('M’écrire un message', 'Write me a message'), kw: 'contact form formulaire', run: function () { goTo(form); setTimeout(function () { fName.focus({ preventScroll: true }); }, 450); } });
+    list.push({ g: G4, icon: 'dl', label: tr('Télécharger mon CV', 'Download my CV'), kw: 'cv resume pdf', run: function () { var a = document.createElement('a'); a.href = 'CV.pdf'; a.download = ''; document.body.appendChild(a); a.click(); a.remove(); toast(tr('Téléchargement du CV…', 'Downloading CV…')); } });
+    list.push({ g: G4, icon: 'theme', label: tr('Changer de thème', 'Toggle theme'), kw: 'dark light sombre clair', run: function () { themeBtn.click(); } });
+    list.push({ g: G4, icon: 'lang', label: tr('Switch to English', 'Passer en français'), kw: 'langue language', run: function () { langBtn.click(); } });
+    list.push({ g: G4, icon: 'ext', label: tr('Ouvrir mon GitHub', 'Open my GitHub'), hint: 'github.com', run: function () { window.open('https://github.com/' + GH_USER, '_blank', 'noopener'); } });
+    list.push({ g: G4, icon: 'ext', label: tr('Ouvrir mon LinkedIn', 'Open my LinkedIn'), hint: 'linkedin.com', run: function () { window.open('https://www.linkedin.com/in/ibrahim-savadogo-70063128a', '_blank', 'noopener'); } });
     return list;
   }
-  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
-  function renderList() {
+  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function renderCmdkList() {
     var q = norm(cmdkInput.value.trim());
     var all = buildItems();
     items = all.filter(function (it) { return !q || norm(it.label + ' ' + (it.kw || '') + ' ' + (it.hint || '')).indexOf(q) !== -1; });
@@ -1440,8 +2028,8 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   }
   function openCmdk() {
     lastFocus = document.activeElement;
-    cmdkInput.placeholder = tr('Rechercher un projet, une section, une action…', 'Search a project, a section, an action…');
-    cmdkInput.value = ''; sel = 0; renderList();
+    cmdkInput.placeholder = tr('Rechercher un projet, un aperçu, une action…', 'Search a project, a preview, an action…');
+    cmdkInput.value = ''; sel = 0; renderCmdkList();
     cmdk.classList.add('open'); document.body.style.overflow = 'hidden';
     setTimeout(function () { cmdkInput.focus(); }, 10);
   }
@@ -1452,14 +2040,25 @@ footer { padding: 32px 0 48px; color: var(--ink-3); font-size: 14px; }
   function runSel(i) { var it = items[i]; if (!it) return; closeCmdk(); setTimeout(it.run, 30); }
   cmdkBtn.addEventListener('click', openCmdk);
   cmdk.addEventListener('mousedown', function (e) { if (e.target === cmdk) closeCmdk(); });
-  cmdkInput.addEventListener('input', function () { sel = 0; renderList(); });
+  cmdkInput.addEventListener('input', function () { sel = 0; renderCmdkList(); });
   cmdkList.addEventListener('click', function (e) { var b = e.target.closest('.cmdk-item'); if (b) runSel(+b.getAttribute('data-i')); });
   cmdkList.addEventListener('mousemove', function (e) { var b = e.target.closest('.cmdk-item'); if (b && +b.getAttribute('data-i') !== sel) setSel(+b.getAttribute('data-i')); });
+
+  /* ---------- Clavier global ---------- */
   document.addEventListener('keydown', function (e) {
-    var open = cmdk.classList.contains('open');
-    if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); open ? closeCmdk() : openCmdk(); return; }
-    if (!open && e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openCmdk(); return; }
-    if (!open) return;
+    var cOpen = cmdk.classList.contains('open');
+    var lOpen = lb.classList.contains('open');
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+      e.preventDefault(); if (lOpen) lbClose(); cOpen ? closeCmdk() : openCmdk(); return;
+    }
+    if (lOpen) {
+      if (e.key === 'Escape') { e.preventDefault(); lbClose(); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); lbShow(lbIdx + 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); lbShow(lbIdx - 1); }
+      return;
+    }
+    if (!cOpen && e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openCmdk(); return; }
+    if (!cOpen) return;
     if (e.key === 'Escape') { e.preventDefault(); closeCmdk(); }
     else if (e.key === 'ArrowDown') { e.preventDefault(); setSel(sel + 1); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); setSel(sel - 1); }

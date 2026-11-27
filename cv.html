@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrahim Savadogo · CV</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Source imprimable du CV. Exporter avec :
+   tools/make_cv.ps1   (Chrome sans interface, --print-to-pdf) */
+:root {
+  --ink: #15171A; --ink-2: #41464E; --ink-3: #6E747E; --line: #DDD9D2;
+  --accent: #27568F; --soft: #EEF2F8;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Inter', system-ui, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #F2F0EC; color: var(--ink); font: 400 9.5pt/1.42 var(--sans); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; min-height: 297mm; margin: 0 auto; background: #fff; display: grid; grid-template-columns: 62mm 1fr; }
+h1, h2, h3 { margin: 0; }
+p, ul { margin: 0; padding: 0; }
+li { list-style: none; }
+
+/* ---- Colonne latérale ---- */
+.side { background: #F7F6F3; border-right: 1px solid var(--line); padding: 11mm 6.5mm; }
+.side h2 { font: 500 7.2pt var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 2.2mm; }
+.side section { margin-bottom: 5.2mm; }
+.side li { font-size: 8.6pt; color: var(--ink-2); padding: .5mm 0; line-height: 1.38; }
+.side li b { color: var(--ink); font-weight: 600; display: block; font-size: 8.8pt; }
+.side a { color: var(--ink-2); text-decoration: none; word-break: break-word; }
+.ct li { display: flex; gap: 2.2mm; align-items: baseline; }
+.ct i { width: 2mm; height: 2mm; border-radius: 50%; background: var(--accent); flex: none; position: relative; top: -.3mm; }
+.skill { margin-bottom: 2.4mm; }
+.skill b { display: block; font-size: 8.8pt; font-weight: 600; margin-bottom: .3mm; }
+.skill span { font-size: 8.1pt; color: var(--ink-3); line-height: 1.36; display: block; }
+
+/* ---- Colonne principale ---- */
+.main { padding: 10mm 9mm 8mm 7.5mm; }
+.head { border-bottom: 1px solid var(--line); padding-bottom: 3.6mm; margin-bottom: 3.6mm; }
+.head h1 { font-family: var(--serif); font-size: 21pt; line-height: 1.02; letter-spacing: -.02em; font-weight: 700; }
+.head .role { font-size: 10.4pt; font-weight: 600; color: var(--accent); margin-top: 1.4mm; }
+.head .stack { font: 400 8.2pt var(--mono); color: var(--ink-3); margin-top: 1.6mm; }
+.badges { display: flex; gap: 1.6mm; margin-top: 2.4mm; flex-wrap: wrap; }
+.badge { font: 500 7.6pt var(--mono); background: var(--soft); color: var(--accent); border-radius: 2mm; padding: .9mm 2.4mm; }
+.summary { font-size: 8.9pt; color: var(--ink-2); line-height: 1.4; }
+.main h2 { font: 500 7.2pt var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  margin: 2.6mm 0 1.5mm; padding-bottom: .8mm; border-bottom: 1px solid var(--line); }
+.job { margin-bottom: 2.3mm; break-inside: avoid; }
+.job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+.job-top h3 { font-size: 9.8pt; font-weight: 600; }
+.job-top .when { font: 500 7.9pt var(--mono); color: var(--ink-3); white-space: nowrap; }
+.job .org { font-size: 8.3pt; color: var(--ink-3); margin: .3mm 0 .8mm; line-height: 1.36; }
+.job li { font-size: 8.5pt; color: var(--ink-2); padding-left: 3.2mm; position: relative; line-height: 1.34; margin-bottom: .4mm; }
+.job li::before { content: ''; position: absolute; left: 0; top: 1.9mm; width: 1.8mm; height: .35mm; background: var(--accent); }
+.job .tech { font: 400 7.9pt var(--mono); color: var(--ink-3); margin-top: .9mm; }
+.job .tech b { color: var(--ink-2); font-weight: 500; }
+@page { size: A4; margin: 0; }
+@media print { body { background: #fff; } .page { box-shadow: none; margin: 0; } }
+@media screen { .page { box-shadow: 0 2px 10px rgba(0,0,0,.08), 0 20px 50px rgba(0,0,0,.1); margin: 14px auto; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="side">
+    <section>
+      <h2>Contact</h2>
+      <ul class="ct">
+        <li><i></i><a href="mailto:savadogoibrahim0915@gmail.com">savadogoibrahim0915@gmail.com</a></li>
+        <li><i></i>+225 05 76 47 82 31</li>
+        <li><i></i>Abidjan, Côte d'Ivoire</li>
+        <li><i></i>Présentiel ou télétravail</li>
+        <li><i></i><a href="https://ibrahimsava.github.io">ibrahimsava.github.io</a></li>
+        <li><i></i><a href="https://github.com/ibrahimsava">github.com/ibrahimsava</a></li>
+        <li><i></i><a href="https://www.linkedin.com/in/ibrahim-savadogo-70063128a">LinkedIn · Ibrahim Savadogo</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Compétences</h2>
+      <div class="skill"><b>Backend</b><span>Java 17 et 21, Spring Boot, Spring Security, Spring Data JPA, Spring Cloud Gateway, Python, Django, Django REST Framework, API REST</span></div>
+      <div class="skill"><b>Architecture</b><span>Microservices, architecture en couches, DTO et mappers, messagerie asynchrone RabbitMQ, saga et compensation, JWT RS256 et JWKS</span></div>
+      <div class="skill"><b>Frontend &amp; mobile</b><span>Angular, TypeScript, Flutter, Dart, Firebase, HTML, CSS, Bootstrap</span></div>
+      <div class="skill"><b>Bases de données</b><span>PostgreSQL, MySQL, MongoDB, Flyway, SQL avancé, modélisation relationnelle</span></div>
+      <div class="skill"><b>Data &amp; ML</b><span>Pandas, NumPy, scikit-learn, Matplotlib, Power BI, Google Earth Engine</span></div>
+      <div class="skill"><b>DevOps &amp; outils</b><span>Docker, Docker Compose, GitHub Actions, Git, Maven, Linux, HPC, Kubernetes, Postman, Swagger</span></div>
+      <div class="skill"><b>IoT</b><span>ESP32, Arduino, C++</span></div>
+    </section>
+
+    <section>
+      <h2>Langues</h2>
+      <ul>
+        <li><b>Français</b>Langue maternelle</li>
+        <li><b>Anglais</b>Professionnel, oral et écrit</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Atouts</h2>
+      <ul>
+        <li>Vision de bout en bout, du capteur à l'interface</li>
+        <li>Code structuré et projets documentés</li>
+        <li>Travail en équipes pluridisciplinaires</li>
+        <li>Apprentissage rapide de nouvelles technologies</li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main">
+    <div class="head">
+      <h1>Ibrahim Savadogo</h1>
+      <p class="role">Ingénieur logiciel Full Stack · 2 ans d'expérience</p>
+      <p class="stack">Java / Spring Boot · Angular · Flutter · Python / Django · Data &amp; IoT</p>
+      <div class="badges">
+        <span class="badge">2 ans d'expérience</span>
+        <span class="badge">Master en informatique</span>
+        <span class="badge">CDI ou freelance</span>
+      </div>
+    </div>
+
+    <p class="summary">Ingénieur logiciel titulaire d'un Master en informatique, avec <b>2 ans d'expérience</b> professionnelle. Je conçois des applications complètes : API sécurisées en Spring Boot et Django, plateformes découpées en microservices, interfaces Angular et Flutter, traitements asynchrones avec RabbitMQ et Docker. Mon passage par le data engineering et l'IoT me permet de couvrir la chaîne entière, de la donnée collectée à son exploitation.</p>
+
+    <h2>Expérience professionnelle</h2>
+
+    <div class="job">
+      <div class="job-top"><h3>Développeur Full Stack</h3><span class="when">2025 · aujourd'hui</span></div>
+      <p class="org">Projets indépendants et sous contrat · Abidjan</p>
+      <ul>
+        <li><b>COSIS, plateforme micro-banking</b> : neuf microservices Spring Boot (Java 21) derrière un Spring Cloud Gateway, identité centralisée en JWT RS256 avec JWKS, découverte Eureka, Config Server et traçage Zipkin. Décaissement de crédit orchestré en saga sur RabbitMQ avec compensation, une base PostgreSQL et des migrations Flyway par service, backoffice Angular.</li>
+        <li><b>XVibe, API de plateforme</b> : treize endpoints documentés avec OpenAPI, authentification JWT avec jeton de rafraîchissement, MongoDB Atlas, déploiement automatisé par GitHub Actions et Docker.</li>
+        <li><b>Skulvi CV, analyse de candidatures</b> : extraction du profil par un modèle de langage, puis scoring déterministe calculé en Java, chaque compétence retenue devant être justifiée par un extrait du CV.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Stagiaire ingénieur IoT &amp; data</h3><span class="when">01/2025 · 07/2025</span></div>
+      <p class="org">WASCAL · Burkina Faso</p>
+      <ul>
+        <li>Conception d'un système embarqué IoT pour la collecte de données environnementales en temps réel.</li>
+        <li>Développement de l'application mobile de supervision avec Flutter.</li>
+        <li>Scripts Python d'analyse de données climatiques, stockage SQL et tableaux de bord d'aide à la décision.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Data engineering &amp; développement</h3><span class="when">01/2024 · 07/2025</span></div>
+      <p class="org">Ouaga Centre de Compétence · Ouagadougou</p>
+      <ul>
+        <li>Conception de flux de traitement de données : nettoyage, transformation et intégration.</li>
+        <li>Requêtes SQL avancées, tableaux de bord Power BI et suivi des KPI.</li>
+        <li>Développement web Django et mobile Flutter, données géospatiales avec Google Earth Engine, calcul HPC sous Linux.</li>
+      </ul>
+    </div>
+
+    <h2>Projets clés</h2>
+
+    <div class="job">
+      <div class="job-top"><h3>Irrigation intelligente contre le gaspillage d'eau</h3><span class="when">Projet de Master</span></div>
+      <p class="org">Capteurs et firmware ESP32 en C++, synchronisation Firebase, application Flutter : tableau de bord, graphiques, carte des parcelles, pilotage de la vanne.</p>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Pipeline ERP automatisé avec machine learning</h3><span class="when">Python · MySQL</span></div>
+      <p class="org">Base MySQL de 8 tables, trois modèles scikit-learn (prévision des ventes, R² > 0,85 ; segmentation K-Means ; détection d'anomalies) et rapport PDF généré à chaque exécution.</p>
+    </div>
+
+    <h2>Formation</h2>
+
+    <div class="job">
+      <div class="job-top"><h3>Master en informatique</h3><span class="when">2023 · 2025</span></div>
+      <p class="org">Université Joseph Ki-Zerbo · Burkina Faso · Mémoire sur les systèmes embarqués</p>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Licence en physique-chimie</h3><span class="when">2018 · 2020</span></div>
+      <p class="org">Université Félix Houphouët-Boigny · Abidjan</p>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Programme AI for Climate &amp; Weather Forecasting</h3><span class="when">11/2024</span></div>
+      <p class="org">AIMS · Sénégal · Machine learning appliqué au climat et à la prévision météo</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>
